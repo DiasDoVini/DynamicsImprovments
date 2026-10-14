@@ -5,7 +5,7 @@ Mod para tModLoader (Terraria) que adiciona e melhora mecânicas do jogo. A prim
 - Autor: Vini
 - Versão: 0.1
 - Lado: cliente e servidor (`side = Both`)
-- Dependência de mod: [AstralFx](https://github.com/DiasDoVini) (biblioteca de efeitos visuais, referenciada em `build.txt`)
+- Dependência de mod: AstralFx (biblioteca de efeitos visuais, referenciada em `build.txt`)
 - Integração opcional: MultiEquip (via `Mod.Call`, sem referência de assembly)
 
 ## Funcionalidades
