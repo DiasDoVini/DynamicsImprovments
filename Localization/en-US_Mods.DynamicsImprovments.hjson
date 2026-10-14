@@ -1,0 +1,2080 @@
+Keybinds: {
+	WeaponArt.DisplayName: Art of War
+	ToggleArtMode.DisplayName: Twin Arts Mode
+}
+
+WeaponArts: {
+	Tooltip: Art of War: {0} [{1}]
+	NeedsEmblem: Requires the War Emblem
+	ModeSequential: Twin arts: one after the other
+	ModeSimultaneous: Twin arts: all at once, each by a clone
+
+	ThrowSpear: {
+		DisplayName: Throw Spear
+		Description: Hurls the spear forward for 150% damage, piercing up to 3 enemies
+	}
+
+	TripleStab: {
+		DisplayName: Triple Stab
+		Description: Three quick stabs; the last one reaches further and deals 175% damage
+	}
+
+	UppercutSlash: {
+		DisplayName: Uppercut Slash
+		Description: Leaps with a rising slash from the ground up for 175% damage
+	}
+
+	DimensionalSlash: {
+		DisplayName: Dimensional Slash
+		Description:
+			'''
+			Tears open a sphere of cut space at the cursor, up to three times your reach away
+			A flurry of cuts deals 75% damage each, and a final cut deals 225%
+			'''
+	}
+
+	InstantFreeze: {
+		DisplayName: Instant Freeze
+		Description:
+			'''
+			Hurls the spear in a burst of ice, freezing enemies it hits solid for 8 seconds
+			Bosses are frostbitten instead
+			'''
+	}
+
+	MushroomMadness: {
+		DisplayName: Mushroom Madness
+		Description: Hurls the spear, sowing mushrooms along its path and confusing enemies it hits
+	}
+
+	SacredTreasureXCalibur: {
+		DisplayName: Sacred Treasure X-Calibur
+		Description:
+			'''
+			Hold to gather light, release to bring down a sweeping blade of light
+			The longer the charge, the longer and stronger the blade (200% to 500% damage)
+			'''
+	}
+
+	QuintupleShot: {
+		DisplayName: Quintuple Shot
+		Description: Fires five shots in quick succession
+	}
+
+	HerosCombo: {
+		DisplayName: Hero's Combo
+		Description:
+			'''
+			A five-move combo, each move sending a slash of light flying forward
+			The final blow sends a huge slash for 250% damage
+			'''
+	}
+
+	ForcefulThrow: {
+		DisplayName: Forceful Throw
+		Description:
+			'''
+			Hold to rise into the air and draw the spear back, release to hurl it at the cursor
+			It bursts into explosions of light where it strikes
+			The longer the charge, the faster and stronger the throw (200% to 500% damage)
+			'''
+	}
+
+	Iaijutsu: {
+		DisplayName: Iaijutsu
+		Description:
+			'''
+			Blinks forward through anything in the way, untouchable while dashing
+			Each blink leaves a hanging cut behind, dealing 80% damage each
+			'''
+	}
+
+	Orbit: {
+		DisplayName: Orbit
+		Description: Three yoyos circle you for 5 seconds, batting away weak enemy shots
+	}
+
+	SeismicSlam: {
+		DisplayName: Seismic Slam
+		Description: Spins the flail overhead and slams it down, sending a shockwave along the ground that throws enemies into the air
+	}
+
+	Ricochet: {
+		DisplayName: Ricochet
+		Description: Throws a boomerang that bounces between up to 5 enemies for 120% damage before returning
+	}
+
+	SuppressingFire: {
+		DisplayName: Suppressing Fire
+		Description: Sprays 20 shots at the cursor without spending any ammo
+	}
+
+	RocketJump: {
+		DisplayName: Rocket Jump
+		Description: Blasts the ground at the cursor for 150% damage and launches you the other way
+	}
+
+	Overcharge: {
+		DisplayName: Overcharge
+		Description:
+			'''
+			Hold to pour mana into the staff, release for an overcharged spell
+			The longer the charge, the more projectiles, bigger and stronger (150% to 300% damage)
+			'''
+	}
+
+	PageStorm: {
+		DisplayName: Page Storm
+		Description: Four pages circle you for 5 seconds, casting the book's spell for 60% damage
+	}
+
+	Rally: {
+		DisplayName: Rally
+		Description: Every minion charges the cursor and deals 30% more damage for 5 seconds
+	}
+
+	Lasso: {
+		DisplayName: Lasso
+		Description: Throws a line that reels light enemies in, or pulls you to heavy ones
+	}
+
+	TunnelDig: {
+		DisplayName: Tunnel
+		Description: Bores a three-tile-wide tunnel toward the cursor; stronger pickaxes dig further
+	}
+
+	Timber: {
+		DisplayName: Timber!
+		Description: Fells the whole tree at the cursor, gathers what it drops and replants it with an acorn
+	}
+
+	Demolish: {
+		DisplayName: Demolish
+		Description: Clears the background walls around the cursor
+	}
+
+	ToolOverdrive: {
+		DisplayName: Overdrive
+		Description: For 5 seconds your pickaxe mines a 3x3 area at once
+	}
+
+	NetSweep: {
+		DisplayName: Sweep
+		Description: Catches every critter around you at once
+	}
+
+	FishermansCall: {
+		DisplayName: Fisherman's Call
+		Description: 30% more fishing power for 3 minutes
+	}
+
+	TotalEclipse: {
+		DisplayName: Total Eclipse
+		Description:
+			'''
+			Blinks above the nearest enemy and cuts down through it for 250% damage
+			The cut leaves a dark streak hanging for 2 seconds, and you return to where you started
+			'''
+	}
+
+	AbsoluteEclipse: {
+		DisplayName: Absolute Eclipse
+		Description:
+			'''
+			Four blink-and-cut passes in a row, 220% damage each
+			The streaks are cosmic, last 4 seconds and cut what stands in them
+			'''
+	}
+
+	TheForce: {
+		DisplayName: The Force
+		Description: Throws the blade spinning after the cursor for 4 seconds, batting away enemy shots
+	}
+
+	TerrariaArt: {
+		DisplayName: Terraria
+		Description: Drives the sword into the ground; beams of its light burst out of the ground around you
+	}
+
+	XCaliburExcelsius: {
+		DisplayName: X-Calibur Excelsius
+		Description:
+			'''
+			Raises the sword as rainbow beams gather into one shaft of light above it
+			The moment they meet, a blade of light and cosmic sky falls, 1.8 times Excalibur's
+			'''
+	}
+
+	Gale: {
+		DisplayName: Gale
+		Description: A whirlwind at your feet throws you six jumps high
+	}
+
+	Calidus: {
+		DisplayName: Calidus
+		Description: Six stone fists appear overhead and each punches a nearby enemy once for 140% damage
+	}
+
+	TraumaArt: {
+		DisplayName: Trauma
+		Description: For 5 seconds every hit you land confuses the enemy
+	}
+
+	Python: {
+		DisplayName: Python
+		Description: The chained blade comes up out of the ground under the nearest enemy for 160% damage
+	}
+
+	Medusa: {
+		DisplayName: Medusa
+		Description: Chained blades strike from below and above for as long as you hold the key
+	}
+
+	ScarletRain: {
+		DisplayName: Scarlet Rain
+		Description: Knives pour out of the sky over the cursor
+	}
+
+	MadAttack: {
+		DisplayName: Mad Attack
+		Description: Hurls the Scourge downward; it bursts into 15 javelins instead of 3
+	}
+
+	Halloween: {
+		DisplayName: Hallowe'en
+		Description: Two walls of pumpkin fire march away from you, burning what they pass
+	}
+
+	WaterPrisonArt: {
+		DisplayName: Water Prison
+		Description: The flail head latches onto the first enemy it touches and holds it in a bubble that keeps grinding away, for as long as you hold the key
+	}
+
+	Swarm: {
+		DisplayName: Swarm
+		Description: Five knives instead of one, all answering the cursor for 4 seconds
+	}
+
+	ShadowSwarm: {
+		DisplayName: Swarm of Shadows
+		Description: Eight knives thrown one after another, each hunting down whatever is closest
+	}
+
+	FlyingSlashes: {
+		DisplayName: Flying Slashes
+		Description: Throws the weapon's own cuts at the cursor for as long as you hold the key
+	}
+
+	FinalCutArt: {
+		DisplayName: Final Cut
+		Description: For 2 minutes you attack 6 times as fast and hit twice as hard
+	}
+
+	MeteorHunter: {
+		DisplayName: Meteor Hunter
+		Description:
+			'''
+			Casts the eruption past the top of the sky; let go to haul a meteor down onto the cursor
+			The longer it is held the bigger the rock, and holding it five seconds past full overcharges it:
+			a far heavier meteor that hits for 150% more and takes the ground with it
+			'''
+	}
+
+	Apocalypse: {
+		DisplayName: Apocalypse
+		Description:
+			'''
+			Hold to wind up a spear that bends the air around it
+			Where it lands, 10 to 50 more rain down one by one, depending on how long it was held
+			'''
+	}
+
+	SwordBrothers: {
+		DisplayName: Sword Brothers
+		Description:
+			'''
+			The blades the Zenith was forged from gather around you one by one and turn, faster and faster
+			Let go and they fly off, and swords of light rain down for 5 seconds, bursting where they land
+			'''
+	}
+
+	PhoenixNova: {
+		DisplayName: Phoenix Nova
+		Description: Five phoenixes at once instead of one
+	}
+
+	QuickSilver: {
+		DisplayName: Quick Silver
+		Description:
+			'''
+			Hold to steady the aim, then six shots in a row
+			The steadier the hold the tighter they group, and a full hold makes the last one a critical hit
+			'''
+	}
+
+	BubbleHell: {
+		DisplayName: Bubble Hell
+		Description: Five of its shots at once for the price of one round: around twenty bubbles in the air
+	}
+
+	KaBum: {
+		DisplayName: KaBum
+		Description: A burst of nothing but rockets, each one shoving you backwards
+	}
+
+	OnixObsidian: {
+		DisplayName: Onix Obsidian
+		Description: A burst of nothing but dark shots, each one shoving you backwards
+	}
+
+	ChargedShotArt: {
+		DisplayName: Charged Shot
+		Description:
+			'''
+			Hold to pack all four barrels, let go for a wall of pellets
+			The longer the hold the wider they spread and the harder they hit, and the harder you are thrown back
+			'''
+	}
+
+	PhantomNote: {
+		DisplayName: Phantom Note
+		Description:
+			'''
+			Hold to gather the shot: the longer it is held, the thinner and harder the beam
+			The view leans toward the cursor while you aim, the way a sniper's does
+			'''
+	}
+
+	SpecialCharge: {
+		DisplayName: Charged Shot
+		Description:
+			'''
+			Hold to pack the shot, then let go: it leaves the barrel bigger, faster and up to 300% harder
+			Works for any weapon on special ammo, be it a star, a dart, a nail or a pumpkin
+			'''
+	}
+
+	Constellation: {
+		DisplayName: Constellation
+		Description:
+			'''
+			Calls 5 to 15 stars down on the cursor, depending on the charge
+			Each one costs a fallen star and lands for 150% damage
+			'''
+	}
+
+	Supernova: {
+		DisplayName: Supernova
+		Description:
+			'''
+			Drops a star far too big for the barrel on the cursor, bursting into a ring of smaller ones
+			Costs several fallen stars and hits for 400% to 900% damage by charge
+			'''
+	}
+
+	Sandstorm: {
+		DisplayName: Sandstorm
+		Description:
+			'''
+			Looses a whirl of sand that walks forward, dragging enemies into it
+			Spends eight charges of sand and leaves the sand behind when it dies out
+			'''
+	}
+
+	PiercingDartArt: {
+		DisplayName: Piercing Dart
+		Description:
+			'''
+			Hold to pack a dart that runs straight through a whole line of enemies
+			Deals up to 350% damage and makes the ammo's effect last three times as long
+			'''
+	}
+
+	Backdraft: {
+		DisplayName: Backdraft
+		Description:
+			'''
+			Builds pressure in the tank and lets it go as one wide gout of fire
+			Leaves pools of flame burning on the ground ahead, and burns through the gel
+			'''
+	}
+
+	Meltdown: {
+		DisplayName: Meltdown
+		Description:
+			'''
+			Holds a jet of fire for as long as the key is held, up to five seconds
+			The longer it burns, the more it hurts, and the target melts with Ichor
+			'''
+	}
+
+	Greed: {
+		DisplayName: Greed
+		Description:
+			'''
+			Spends eighteen coins at once, each one hitting for 150% damage
+			Coins that find nobody land on the ground to be picked back up
+			'''
+	}
+
+	TargetFlare: {
+		DisplayName: Target Flare
+		Description:
+			'''
+			The flare chases the nearest enemy and burns on it for twelve seconds
+			A marked enemy stands out and takes 25% more damage from anything
+			'''
+	}
+
+	ClusterBomb: {
+		DisplayName: Cluster Bomb
+		Description:
+			'''
+			Hold to pack a bolt that arcs out and bursts wherever it lands
+			The blast comes apart into as many as 22 pieces of shrapnel
+			'''
+	}
+
+	Avalanche: {
+		DisplayName: Avalanche
+		Description:
+			'''
+			Sends a snowball rolling along the ground, growing the whole way
+			The bigger it gets, the harder it hits and the further it throws
+			'''
+	}
+
+	SugarRush: {
+		DisplayName: Sugar Rush
+		Description: A spray of twenty-two candies bouncing off everything in sight
+	}
+
+	Harvest: {
+		DisplayName: Harvest
+		Description:
+			'''
+			Lobs five pumpkins in an arc, each thrown a little further than the last
+			They land one after another and the blasts run across the ground
+			'''
+	}
+
+	StakeThroughTheHeart: {
+		DisplayName: Stake Through the Heart
+		Description:
+			'''
+			Hold to pack a piercing stake worth up to 300% damage
+			Against enemies below half their life, it hits up to 150% harder still
+			'''
+	}
+
+	PinDown: {
+		DisplayName: Pin Down
+		Description:
+			'''
+			A burst of twelve nails that pins enemies where they stand for five seconds
+			Once the last nail is in, every one of them goes off for 250% damage
+			'''
+	}
+
+	Purify: {
+		DisplayName: Purify
+		Description:
+			'''
+			Turns over a whole circle of ground, fifteen blocks across, around the cursor at once
+			Uses the solution in the tank and spends six units of it
+			'''
+	}
+
+	ThrownVolley: {
+		DisplayName: Volley
+		Description:
+			'''
+			Throws as many as seven at once, in a wide fan across everything in front
+			Each one hits for 130% damage and pierces two more enemies
+			'''
+	}
+
+	CarpetBomb: {
+		DisplayName: Carpet Bomb
+		Description:
+			'''
+			Lobs up to five bombs, each one thrown further than the last
+			The blasts walk along the ground instead of piling up in one spot
+			'''
+	}
+
+	SteelStormArt: {
+		DisplayName: Steel Storm
+		Description: Twenty shuriken one after another, following the cursor, at 120% damage each
+	}
+
+	Minefield: {
+		DisplayName: Minefield
+		Description:
+			'''
+			Scatters up to twelve spiky balls across the ground ahead, at 140% damage
+			They lie where they settle for thirty seconds, not a moment
+			'''
+	}
+
+	RoyalSwarm: {
+		DisplayName: Royal Swarm
+		Description:
+			'''
+			Three beenades at once, each one worth 140% damage
+			The hive answers with them: fourteen more bees come out
+			'''
+	}
+
+	FreezingSchool: {
+		DisplayName: Freezing School
+		Description:
+			'''
+			Fourteen daggerfish one after another, at 130% damage each
+			Every hit locks the enemy in place for a second and a half
+			'''
+	}
+
+	Skewer: {
+		DisplayName: Skewer
+		Description:
+			'''
+			Six bone javelins driven into almost the same spot, at 150% damage
+			Everything that sticks in lasts three times as long
+			'''
+	}
+
+	SeaOfFlames: {
+		DisplayName: Sea of Flames
+		Description:
+			'''
+			Three bottles arcing out, breaking wherever they land
+			The ground they break on keeps burning for several seconds
+			'''
+	}
+
+	Baptism: {
+		DisplayName: Baptism
+		Description:
+			'''
+			Five flasks in a fan, each thrown a little further than the last
+			Turns over a whole stretch of ground at once instead of one flask at a time
+			'''
+	}
+
+	FreeFire: {
+		DisplayName: Free Fire
+		Description:
+			'''
+			Fifteen shots of the weapon's own, one after another, following the cursor, at 120% damage
+			A weapon that needs no ammo has nothing to spend: the cooldown is the whole price
+			'''
+	}
+
+	Grapple: {
+		DisplayName: Hook
+		Description:
+			'''
+			Throws the harpoon on its line for 250% damage
+			In an enemy the line drags the enemy back; in the ground it drags you over instead
+			'''
+	}
+
+	Frenzy: {
+		DisplayName: Feeding Frenzy
+		Description:
+			'''
+			For twelve seconds every shot lets more piranhas out at once
+			As many as ten of them can be latched on at the same time
+			'''
+	}
+
+	ToxicTide: {
+		DisplayName: Toxic Tide
+		Description:
+			'''
+			Ten bubbles at once in a wide fan, at 130% damage each
+			Wherever one bursts it leaves gas hanging, poisoning whatever walks in
+			'''
+	}
+
+	CoatOfPaint: {
+		DisplayName: Coat of Paint
+		Description:
+			'''
+			Coats blocks and walls in a circle twelve blocks across, all at once
+			Uses the paint in the bag, twelve of it; with none, the gun's own random colours do
+			'''
+	}
+
+	Party: {
+		DisplayName: Party
+		Description:
+			'''
+			A burst of fifty confetti, which does no damage whatsoever
+			Enemies nearby are left confused for six seconds, and you walk away lucky for half a minute
+			'''
+	}
+
+	TranceArt: {
+		DisplayName: Trance
+		Description:
+			'''
+			For eight seconds, channelling costs no mana at all
+			And while it holds, channelled magic hits for 50% more
+			'''
+	}
+
+	GuidedSalvo: {
+		DisplayName: Guided Salvo
+		Description: Three of the rod's own missiles at once, at 150% damage each, hunting targets by themselves
+	}
+
+	AshTrail: {
+		DisplayName: Ash Trail
+		Description:
+			'''
+			One of the rod's own missiles at 200% damage, leaving the ground burning behind it
+			It hunts by itself and goes off when its run is over
+			'''
+	}
+
+	Prism: {
+		DisplayName: Prism
+		Description: Five of the rod's own rainbows, fanning out and hunting by themselves, at 130% damage each
+	}
+
+	OpenBarrelArt: {
+		DisplayName: Open Barrel
+		Description:
+			'''
+			Forty lasers at full rate, with none of the usual spinning up
+			Every shot still bounces on to as many as two more enemies
+			'''
+	}
+
+	Siege: {
+		DisplayName: Siege
+		Description:
+			'''
+			A beam held for as long as the key is, up to five seconds
+			The longer it stays on one place, the deeper it cuts
+			'''
+	}
+
+	StoneGaze: {
+		DisplayName: Stone Gaze
+		Description:
+			'''
+			A look that turns everything within a wide circle to stone for five seconds
+			Whatever is caught in it takes 200% damage on the spot
+			'''
+	}
+
+	TotalPrismArt: {
+		DisplayName: Total Prism
+		Description:
+			'''
+			Twelve beams instead of six, each one burning an enemy of its own
+			With nobody in reach they sweep the ground in front of you
+			'''
+	}
+
+	Battery: {
+		DisplayName: Battery
+		Description:
+			'''
+			Plants three sentries at once, over the usual limit, at 150% damage
+			They stand for half a minute and go before the ones you placed by hand
+			'''
+	}
+
+	TrapChain: {
+		DisplayName: Trap Chain
+		Description:
+			'''
+			Five traps laid in a line, at 130% damage
+			The moment one goes off, the whole line goes with it
+			'''
+	}
+
+	Storm: {
+		DisplayName: Storm
+		Description:
+			'''
+			One aura, two and a half times the radius and twice the damage
+			Anything that walks into it comes out electrified
+			'''
+	}
+
+	BallistaVolley: {
+		DisplayName: Ballista Volley
+		Description:
+			'''
+			Three ballistas planted together, at 140% damage
+			None of them waits for a target: each looses a piercing bolt at once
+			'''
+	}
+
+	Barrage: {
+		DisplayName: Barrage
+		Description:
+			'''
+			For two seconds every Flameburst tower you own fires at the cursor without pausing
+			With no tower standing, the staff fires in their place
+			'''
+	}
+
+	Brood: {
+		DisplayName: Brood
+		Description: Plants the nest and lets eight spiders out with it, all at 140% damage
+	}
+
+	ThreeHeads: {
+		DisplayName: Three Heads
+		Description: Three hydras planted on the same spot, at 150% damage each
+	}
+
+	CrystalPrism: {
+		DisplayName: Crystal Prism
+		Description:
+			'''
+			Plants the crystal and sweeps the ground with six blasts in a line
+			The sweep runs in whatever direction you are aiming
+			'''
+	}
+
+	TwinPortals: {
+		DisplayName: Twin Portals
+		Description: Opens two portals side by side, each at 140% damage
+	}
+
+	WatchfulEye: {
+		DisplayName: Watchful Eye
+		Description: Two Houndius nearly twice the size, each hitting twice as hard
+	}
+
+	Hive: {
+		DisplayName: Hive
+		Description: Plants a hive that spits bees at whatever comes near, for fifteen seconds
+	}
+
+	GuardBreaker: {
+		DisplayName: Guard Breaker
+		Description:
+			'''
+			One slow chop brought down with both hands, at 300% damage
+			Whatever it lands on has no armour worth the name for ten seconds
+			'''
+	}
+
+	StarStepArt: {
+		DisplayName: Star Step
+		Description:
+			'''
+			For ten seconds every swing carries you a hop toward the cursor
+			And leaves one of the sword's own stars where you stood
+			'''
+	}
+
+	Eruption: {
+		DisplayName: Eruption
+		Description: Tears a crack along the ground ahead, spitting lava at every step
+	}
+
+	Roots: {
+		DisplayName: Roots
+		Description:
+			'''
+			Thorns tear up out of the ground in a line ahead, at 150% damage
+			Whatever they catch is held in place and left poisoned
+			'''
+	}
+
+	GiantSeedArt: {
+		DisplayName: Giant Seed
+		Description: Lobs a seed far too big for the tree, bursting into thirty thorns on every side
+	}
+
+	DarkOmenArt: {
+		DisplayName: Dark Omen
+		Description: For eight seconds every swing throws a wave of shadow that curses what it touches
+	}
+
+	BloodThirstArt: {
+		DisplayName: Blood Thirst
+		Description:
+			'''
+			For eight seconds every hit gives back a tenth of the damage as life
+			And leaves the target bleeding
+			'''
+	}
+
+	KawaiJump: {
+		DisplayName: Kawai Jump
+		Description:
+			'''
+			You become one of the sword's cats: bouncing off floors and walls, trailing rainbow
+			Touching is hurting, and nothing can hurt you for the four seconds it lasts
+			'''
+	}
+
+	FallingStar: {
+		DisplayName: Falling Star
+		Description:
+			'''
+			You are thrown into the sky as a comet and fly wherever you aim for three seconds
+			At the end you come down in a burst of light worth 450% damage
+			'''
+	}
+
+	FlowBreakingArt: {
+		DisplayName: Flow Breaking
+		Description:
+			'''
+			Blinks around the nearest enemy seven times over
+			At every stop, a straight thrust runs it through
+			'''
+	}
+
+	DeathCutArt: {
+		DisplayName: Death Cut
+		Description:
+			'''
+			One cut across the whole screen, on the line from you to the cursor, at 400% damage
+			It passes through walls, the way the sickle itself does
+			'''
+	}
+
+	BadBoysList: {
+		DisplayName: Santa's Bad Boys List
+		Description:
+			'''
+			Plants a christmas tree that hands out random debuffs for twenty seconds
+			Whoever is already on the list gets coal instead of a present
+			'''
+	}
+
+	Volley: {
+		DisplayName: Splinter Volley
+		Description:
+			'''
+			One arrow drawn far past what the bow should take, at 140% damage
+			A handful of splinters goes with it, scattering along the way
+			'''
+	}
+
+	Rivet: {
+		DisplayName: Rivet
+		Description: You go in with the short blade and bounce straight back out, at 180% damage
+	}
+
+	CrookedShot: {
+		DisplayName: Crooked Shot
+		Description: Five arrows loosed far too wide, which correct themselves and hunt
+	}
+
+	ShieldBash: {
+		DisplayName: Shoulder Bash
+		Description:
+			'''
+			A shove that sends everything in front flying and reeling
+			Whatever finds a wall wears the landing as well
+			'''
+	}
+
+	HeavyShot: {
+		DisplayName: Heavy Shot
+		Description: One heavy arrow through four enemies, and it knocks them over
+	}
+
+	CleanCut: {
+		DisplayName: Clean Cut
+		Description:
+			'''
+			One cut, placed rather than swung, at 260% damage and always critical
+			The world drags for an instant as it passes
+			'''
+	}
+
+	SilverArrow: {
+		DisplayName: Silver Arrow
+		Description: One seeking arrow that always lands critical, at 280% damage
+	}
+
+	LightFingers: {
+		DisplayName: Light Fingers
+		Description: Marks every enemy nearby, so from then on they leak coins when struck
+	}
+
+	GoldenArrow: {
+		DisplayName: Golden Arrow
+		Description:
+			'''
+			One heavy arrow with a shower of silver coins alongside it
+			The coins that find nobody land on the floor to be picked back up
+			'''
+	}
+
+	Splinter: {
+		DisplayName: Splinter
+		Description: The weapon shatters into a fan of nine splinters and puts itself back together
+	}
+
+	Scrap: {
+		DisplayName: Scrap
+		Description: An ungainly spin that throws off three cuts, one to every side
+	}
+
+	IronGuard: {
+		DisplayName: Iron Guard
+		Description:
+			'''
+			For three seconds every blow is turned aside instead of landing on you
+			Each one turned is handed back as a cut worth 250% of what it would have cost
+			'''
+	}
+
+	TrueThrust: {
+		DisplayName: True Thrust
+		Description: One long thrust through as many as six enemies, and it never glances off
+	}
+
+	Fortune: {
+		DisplayName: Fortune
+		Description:
+			'''
+			Throws fourteen gold coins at once, each worth 130% damage
+			The ones that find nobody land on the floor to be picked back up
+			'''
+	}
+
+	RawPrism: {
+		DisplayName: Raw Prism
+		Description: Three seeking beams, in the colour of whichever stone is set in the staff
+	}
+
+	MasterKey: {
+		DisplayName: Master Key
+		Description:
+			'''
+			Holds the sword up and opens a lock across a wide circle
+			Everything the marked take over the next three seconds comes back to them at once
+			'''
+	}
+
+	LightBlade: {
+		DisplayName: Light Blade
+		Description:
+			'''
+			Three moves in a row with a blade twice the sword, which goes through walls
+			The last one throws the beam the sword was holding back
+			'''
+	}
+
+	Blizzard: {
+		DisplayName: Blizzard
+		Description:
+			'''
+			A storm of ten seconds that walks along with you
+			Whatever strays into it burns with cold, and now and then freezes outright
+			'''
+	}
+
+	HomeRun: {
+		DisplayName: Home Run
+		Description:
+			'''
+			A swing that sends the target flying through the air
+			The further it flies, the harder the landing when it finds the ground
+			'''
+	}
+
+	Makahadoma: {
+		DisplayName: Makahadoma
+		Description:
+			'''
+			Holds time for five seconds: enemies stop and the shots hang in the air
+			Only you move; bosses are dragged down to a crawl rather than stopped
+			'''
+	}
+
+	AroundTheWorld: {
+		DisplayName: Around the World
+		Description:
+			'''
+			The string is let all the way out and the yoyo taken right round you
+			Eight cuts, in the colour of whatever the yoyo is made of
+			'''
+	}
+
+	MoltenVein: {
+		DisplayName: Molten Vein
+		Description:
+			'''
+			The whole vein of hellstone or obsidian comes out at once, up to ninety blocks
+			And for two minutes the lava stops being a problem
+			'''
+	}
+
+	HallowedSight: {
+		DisplayName: Hallowed Sight
+		Description:
+			'''
+			For thirty seconds a light shows the ore around you
+			Traps show up in red, and whatever moves in the dark in orange
+			'''
+	}
+
+	GoldSense: {
+		DisplayName: Nose for Gold
+		Description:
+			'''
+			An arrow of coins points at the nearest gold or platinum for a minute
+			And the vein under the cursor comes out whole, if the pick can manage it
+			'''
+	}
+
+	RemoteDig: {
+		DisplayName: Spectral Dig
+		Description: Digs a seven by seven patch at the cursor, without going anywhere near it
+	}
+
+	LunarBore: {
+		DisplayName: Lunar Bore
+		Description: Opens a sphere six blocks across at the cursor, drops and all
+	}
+
+	Regrowth: {
+		DisplayName: Regrowth
+		Description: Plants up to twenty saplings on the grass around you, giving the jungle its own back
+	}
+
+	Shaft: {
+		DisplayName: Shaft
+		Description: Sinks a shaft two blocks wide and twenty-two deep under the cursor
+	}
+
+	BoomerangRing: {
+		DisplayName: Boomerang Ring
+		Description: Six boomerangs go out in a circle and bounce around for six seconds
+	}
+
+	LongReach: {
+		DisplayName: Reach
+		Description: One long piercing thrust at 200% damage
+	}
+
+	BlackPowder: {
+		DisplayName: Black Powder
+		Description:
+			'''
+			Everything in the barrel at once: twelve pellets in a tight fan
+			The kick shoves you backwards
+			'''
+	}
+
+	Skyburst: {
+		DisplayName: Skyburst
+		Description: Seven shots and a burst left burning out ahead of them
+	}
+
+	LashStorm: {
+		DisplayName: Lash Storm
+		Description: Eight lashes in a fan, covering everything in front
+	}
+
+	LesserCall: {
+		DisplayName: Lesser Call
+		Description: Six extra minions for twenty seconds, taking no minion room at all
+	}
+
+	DragonCoil: {
+		DisplayName: Twin Dragons
+		Description: Two more dragons for twenty seconds, taking no minion room at all
+	}
+
+	RainbowFan: {
+		DisplayName: Fan of Colours
+		Description: Eight coloured beams bouncing around the place for five seconds
+	}
+
+	RestlessFlame: {
+		DisplayName: Restless Flame
+		Description: Ten flames born around you, going through walls and leaving a curse
+	}
+
+	SparkStorm: {
+		DisplayName: Spark Storm
+		Description: Fourteen sparks bouncing off the world, of fire or of frost
+	}
+
+	OddSwing: {
+		DisplayName: Improbable Swing
+		Description: Five cuts with whatever that thing in your hand is
+	}
+
+	Minefield2: {
+		DisplayName: Martian Minefield
+		Description: Six mines laid in a row ahead, live for ten seconds
+	}
+
+	Boarding: {
+		DisplayName: Boarding
+		Description: Four wide cuts in a fan, the opening every boarder knows
+	}
+
+	AnchorHaul: {
+		DisplayName: Haul In
+		Description: The anchor goes out on its chain and drags as many as three enemies to you
+	}
+
+	PirateCrew: {
+		DisplayName: Crew
+		Description: Six extra pirates for twenty seconds, taking no minion room at all
+	}
+
+	DarkReaping: {
+		DisplayName: Dark Reaping
+		Description: Eight scythes go out through walls, hunting for six seconds
+	}
+
+	NeedleWall: {
+		DisplayName: Needle Wall
+		Description: Eighteen needles side by side, all leaving at once
+	}
+
+	IceStorm: {
+		DisplayName: Ice Storm
+		Description: Twenty shards of ice come down across the cursor's ground
+	}
+
+	SnowBarrage: {
+		DisplayName: Snow Barrage
+		Description: Six freezing blasts walking away across the ground
+	}
+
+	FestiveThrow: {
+		DisplayName: Party Favour
+		Description: Seven sweets thrown flat, bouncing around for five seconds
+	}
+
+	RyderShot: {
+		DisplayName: Shot to the Eye
+		Description: Eight quick shots in a row, the one that was always going to take an eye out
+	}
+
+	Electrosphere: {
+		DisplayName: Electrosphere
+		Description: Three electric fields left standing around the cursor for eight seconds
+	}
+
+	FoulWeather: {
+		DisplayName: Foul Weather
+		Description: Nine weather fronts bouncing around the place for five seconds
+	}
+
+	WallFire: {
+		DisplayName: Covering Fire
+		Description: Fifteen shots in a row, with the view shaking along
+	}
+
+	LittleOnes: {
+		DisplayName: The Little Ones
+		Description: Six extra minions for twenty seconds, taking no minion room at all
+	}
+
+	EternityGuard: {
+		DisplayName: Eternity Guard
+		Description:
+			'''
+			The Old One's Army way: the guard held up for four seconds
+			Every blow taken is turned aside and handed back
+			'''
+	}
+
+	DragonFury: {
+		DisplayName: Dragon's Fury
+		Description: Ten of the dragon's strikes at once, every one of them hunting
+	}
+
+	OpenTome: {
+		DisplayName: Open Tome
+		Description: Twelve pages go out in a ring and hunt for five seconds
+	}
+
+	WildZap: {
+		DisplayName: Wild Zap
+		Description: Twelve shots, each deciding for itself where it is going
+	}
+
+	ChainRelease: {
+		DisplayName: Chain Release
+		Description: Five balls off the chain, bouncing around and leaving enemies confused
+	}
+
+	DrumFire: {
+		DisplayName: Full Drum
+		Description: Twenty shots without a pause, until the drum is out
+	}
+
+	LightShards: {
+		DisplayName: Shards of Light
+		Description: Fourteen shards of light scattered wide, all of them hunting
+	}
+
+	FoulSpray: {
+		DisplayName: Foul Spray
+		Description: Five pools in a row ahead, of ichor or of cursed flame
+	}
+
+	HeavySwat: {
+		DisplayName: Heavy Swat
+		Description:
+			'''
+			A swat that sends everything in front of it flying
+			Whatever finds the world wears the landing
+			'''
+	}
+
+	FishCharge: {
+		DisplayName: Fish Charge
+		Description: You go in behind the spear and it runs through everything ahead
+	}
+
+	IchorTide: {
+		DisplayName: Ichor Tide
+		Description: Four pools of ichor in a row ahead, stripping the guard off whatever stands in them
+	}
+
+	FalconFlurry: {
+		DisplayName: Flurry
+		Description: Seven short cuts in every direction, too quick to count
+	}
+
+	ShardBurst: {
+		DisplayName: Shard Burst
+		Description: Sixteen shards bouncing off the world for four seconds
+	}
+
+	Downpour: {
+		DisplayName: Downpour
+		Description: A standing rain over the spot you aimed at, soaking whatever is under it
+	}
+
+	EndlessBolt: {
+		DisplayName: Endless Bolt
+		Description: Six water bolts that bounce for ten seconds without losing speed
+	}
+
+	BatRoost: {
+		DisplayName: Roost
+		Description: Twelve burning bats that hunt on their own
+	}
+
+	SpectralBeam: {
+		DisplayName: Spectral Beam
+		Description: Five beams that go through walls and whatever is standing behind them
+	}
+
+	InfernoPit: {
+		DisplayName: Inferno Pit
+		Description: Three pits of fire opened around the cursor, standing for seven seconds
+	}
+
+	SoulHarvest: {
+		DisplayName: Soul Harvest
+		Description:
+			'''
+			Eight souls that hunt straight through walls
+			What they bring back comes to you as life
+			'''
+	}
+
+	PaladinThrow: {
+		DisplayName: Paladin's Hammer
+		Description:
+			'''
+			Three hammers bouncing around the place for seven seconds
+			And a paladin's guard with them: endurance for eight seconds
+			'''
+	}
+
+	PerfectShot: {
+		DisplayName: Perfect Shot
+		Description:
+			'''
+			One shot at 400% damage, always critical, through everything in the way
+			The world drags for an instant as it leaves
+			'''
+	}
+
+	MagnetField: {
+		DisplayName: Magnetic Field
+		Description: A sphere left hanging for eight seconds, electrifying whatever comes near
+	}
+
+	StormArc: {
+		DisplayName: Storm Arc
+		Description: Fourteen arrows at once, across a wide arc
+	}
+
+	CursedWall: {
+		DisplayName: Cursed Wall
+		Description: A wall of cursed flame five storeys tall, standing for eight seconds
+	}
+
+	ThousandCuts: {
+		DisplayName: Thousand Cuts
+		Description:
+			'''
+			Fourteen cuts in every direction, fast enough that the world drags
+			The quickest weapon in the game, made quicker
+			'''
+	}
+
+	DaggerFan: {
+		DisplayName: Dagger Fan
+		Description: Nine daggers in a fan, all of them hunting and coming back
+	}
+
+	Bombardment: {
+		DisplayName: Bombardment
+		Description: Six blasts walking away across the ground, one after another
+	}
+
+	MagnumRound: {
+		DisplayName: Magnum Round
+		Description: One round at 300% damage, straight through the whole line of them
+	}
+
+	Bramble: {
+		DisplayName: Bramble
+		Description: Thorns come up on both sides of you, and under the cursor besides
+	}
+
+	LeafStorm: {
+		DisplayName: Leaf Storm
+		Description: Twenty leaves at once, every one of them hunting and poisoning
+	}
+
+	LooseFlower: {
+		DisplayName: Loose Flower
+		Description: Three flowers come off the vine and bounce around for seven seconds
+	}
+
+	JungleCall: {
+		DisplayName: Jungle Call
+		Description: Six extra minions for twenty seconds, taking no minion room at all
+	}
+
+	HuntingAxe: {
+		DisplayName: Hunting Axe
+		Description: Five axes that hunt on their own for eight seconds
+	}
+
+	HeatLance: {
+		DisplayName: Heat Lance
+		Description: The beam stops sweeping and sits on one spot, ten piercing shots deep
+	}
+
+	Landslide: {
+		DisplayName: Landslide
+		Description: Six boulders come down on the cursor and the view shakes with them
+	}
+
+	TidalVolley: {
+		DisplayName: Tide
+		Description: Fifteen arrows at once, in a tight fan
+	}
+
+	Typhoon: {
+		DisplayName: Typhoon
+		Description:
+			'''
+			The storm gathers on one spot for six seconds
+			Fourteen blades come out of the middle of it, hunting
+			'''
+	}
+
+	SharkShoal: {
+		DisplayName: Shoal
+		Description: Six extra sharks for twenty seconds, taking no minion room at all
+	}
+
+	StarThrust: {
+		DisplayName: Piercing Star
+		Description: Five stars thrown, hunting, each running through four enemies
+	}
+
+	PrismFan: {
+		DisplayName: Prism Fan
+		Description: Nine shots in a wide fan, all of them hunting whatever is near
+	}
+
+	EmpressGuard: {
+		DisplayName: Empress Guard
+		Description: Six of the empress's blades for twenty seconds, taking no minion room
+	}
+
+	FullAuto: {
+		DisplayName: Full Auto
+		Description:
+			'''
+			Twenty-four shots in a second, with the recoil shoving you backwards
+			The view shakes with it
+			'''
+	}
+
+	FlareWall: {
+		DisplayName: Flare Wall
+		Description: Sixteen flares come down at once across the cursor's ground
+	}
+
+	LunarCourt: {
+		DisplayName: Lunar Court
+		Description: Five extra minions for twenty seconds, taking no minion room at all
+	}
+
+	Arcanum: {
+		DisplayName: Arcanum
+		Description: Seven orbs go out in a ring and hunt for seven seconds
+	}
+
+	TerrarianSwarm: {
+		DisplayName: Terrarian
+		Description: Ten companion yoyos come off the string at once and hunt for ten seconds
+	}
+
+	Tentacles: {
+		DisplayName: Tentacles
+		Description:
+			'''
+			The string turns to tentacle and hauls as many as three enemies in
+			Whatever is thrown wears the landing when it finds the world
+			'''
+	}
+
+	Valkyrie: {
+		DisplayName: Valkyrie
+		Description: The yoyo flies hunting and sheds nine feathers along the way
+	}
+
+	LongChain: {
+		DisplayName: Long Chain
+		Description: The string is let all the way out and sweeps the room in five arcs
+	}
+
+	FrozenString: {
+		DisplayName: Frozen String
+		Description:
+			'''
+			Five clouds of ice in a row ahead of you
+			Everything within reach is frozen for a second
+			'''
+	}
+
+	FlyingHive: {
+		DisplayName: Flying Hive
+		Description: The hive comes off the string and sixteen bees go looking
+	}
+
+	BatFlight: {
+		DisplayName: Flight
+		Description: Six extra minions for twenty seconds, taking no minion room at all
+	}
+
+	RedTide: {
+		DisplayName: Red Tide
+		Description:
+			'''
+			A pool of blood bleeds whatever stands in it for seven seconds
+			While it lasts, you heal faster
+			'''
+	}
+
+	LooseHead: {
+		DisplayName: Loose Head
+		Description: Four heads come off the handle and bounce around for seven seconds
+	}
+
+	BloodFall: {
+		DisplayName: Blood Fall
+		Description: Fourteen drops come down on the cursor, every one of them drawing blood
+	}
+
+	Terror: {
+		DisplayName: Terror
+		Description:
+			'''
+			You are gone from sight for five seconds and come out with a cut worth 400% damage
+			Whatever was nearby loses track of you and is left confused
+			'''
+	}
+
+	ToxicSpread: {
+		DisplayName: Case of Flasks
+		Description: Five flasks broken at once, covering the ground in venom
+	}
+
+	Shadowflame: {
+		DisplayName: Shadowflame
+		Description: Eight black flames that hunt, and jump on to the next enemy besides
+	}
+
+	WrenchToss: {
+		DisplayName: Wrench Toss
+		Description: Five wrenches thrown flat, bouncing around and denting armour
+	}
+
+	Momentum: {
+		DisplayName: Momentum
+		Description:
+			'''
+			A run nobody can follow, blade already out, leaving three cuts along the line
+			You are untouchable through the dash; palladium mends you afterwards as well
+			'''
+	}
+
+	Whirl: {
+		DisplayName: Whirl
+		Description: The haft goes round and takes the room with it for three seconds
+	}
+
+	PiercingBurst: {
+		DisplayName: Piercing Burst
+		Description: Eight piercing shots in a single breath
+	}
+
+	Petals: {
+		DisplayName: Petals
+		Description: Ten petals go out in a ring and hunt whatever is nearby
+	}
+
+	Reaping: {
+		DisplayName: Reaping
+		Description: One wide sweep at 220% damage, with two smaller ones either side of it
+	}
+
+	FloweringShot: {
+		DisplayName: Flowering Shot
+		Description: Four arrows that open into seeking petals halfway there
+	}
+
+	Shockwave: {
+		DisplayName: Shockwave
+		Description:
+			'''
+			The blow goes into the ground and the crack runs away spitting whatever it finds
+			The view shakes with it
+			'''
+	}
+
+	TridentThrow: {
+		DisplayName: Trident
+		Description: Three spears thrown side by side, each running through five enemies
+	}
+
+	Fragmentation: {
+		DisplayName: Fragmentation
+		Description: Three arrows and a handful of shrapnel bouncing off the world
+	}
+
+	Judgement: {
+		DisplayName: Judgement
+		Description:
+			'''
+			A column of light comes down on the cursor at 180% damage
+			Whatever stands under it is blinded for five seconds
+			'''
+	}
+
+	ChainedLight: {
+		DisplayName: Chained Light
+		Description: The lash turns to light and jumps on through as many as six enemies
+	}
+
+	HolyCharge: {
+		DisplayName: Holy Charge
+		Description: The charge the lance was made for, with no mount; untouchable through it
+	}
+
+	RadiantDiscs: {
+		DisplayName: Radiant Discs
+		Description: Six discs at once, bouncing off the world for nearly seven seconds
+	}
+
+	TwinEyes: {
+		DisplayName: Twin Eyes
+		Description: Two of each twin for twenty seconds, taking no minion room at all
+	}
+
+	Hedge: {
+		DisplayName: Hedge
+		Description:
+			'''
+			Cages of leaf grow around as many as four enemies and wither on their own
+			Only empty space is filled, and only what grew is taken away again
+			Whatever flies out of the cage is held by the roots instead
+			'''
+	}
+
+	SporeCloud: {
+		DisplayName: Spores
+		Description: Three clouds of spores in a row ahead, poisoning whatever enters
+	}
+
+	Sprout: {
+		DisplayName: Sprout
+		Description: The thrust plants a root, and the root comes up in thorns ahead of you
+	}
+
+	LeafSwarm: {
+		DisplayName: Leaf Swarm
+		Description: Twelve leaves in place of arrows, every one of them hunting
+	}
+
+	VenomPool: {
+		DisplayName: Venom Pool
+		Description: Four pools of venom scattered around the cursor
+	}
+
+	ThornWheel: {
+		DisplayName: Thorn Wheel
+		Description:
+			'''
+			The chakram hangs turning at the spot you aimed at for four seconds
+			Twelve thorns come off its rim and bounce around the place
+			'''
+	}
+
+	VineLash: {
+		DisplayName: Vine Lash
+		Description: The lash goes into the ground and a row of thorns comes up ahead of you
+	}
+
+	HornetNest: {
+		DisplayName: Hornet Nest
+		Description: Five extra hornets for twenty seconds, taking no minion room at all
+	}
+
+	Droning: {
+		DisplayName: Droning
+		Description:
+			'''
+			A cloud of bees hangs where you aimed, poisoning whatever walks in
+			Ten bees come out with it
+			'''
+	}
+
+	HoneyArrow: {
+		DisplayName: Honey Arrow
+		Description: Four arrows, each letting four bees out as it leaves the bow
+	}
+
+	RibShot: {
+		DisplayName: Ribs
+		Description: Six bones that bounce off the world and run through four enemies each
+	}
+
+	Ossuary: {
+		DisplayName: Ossuary
+		Description: Eight bones go out in a ring and come back hunting whatever is near
+	}
+
+	MoonPull: {
+		DisplayName: Blue Moon
+		Description:
+			'''
+			The flail is swung so wide it drags everything nearby into the arc
+			Whatever is dragged in comes out slowed
+			'''
+	}
+
+	SkullRing: {
+		DisplayName: Ring of Skulls
+		Description: Ten skulls close in from every side on the spot you aimed at
+	}
+
+	FrostWave: {
+		DisplayName: Frost Wave
+		Description:
+			'''
+			Three waves of cold roll off the blade
+			Anything close enough to feel them is frozen for a second
+			'''
+	}
+
+	FrozenReturn: {
+		DisplayName: Frozen Return
+		Description: Three boomerangs bouncing for six seconds, freezing whatever they clip
+	}
+
+	IceVolley: {
+		DisplayName: Ice Volley
+		Description: Five arrows of ice, and every hit holds the enemy for a moment
+	}
+
+	DeepCold: {
+		DisplayName: Deep Cold
+		Description: A standing cold at the spot you aimed at, burning whatever enters for seven seconds
+	}
+
+	FrostLash: {
+		DisplayName: Frost Lash
+		Description: Three clouds of frost in a row ahead, left hanging by the crack of the whip
+	}
+
+	Mandible: {
+		DisplayName: Mandible
+		Description:
+			'''
+			The jaws close and haul in everything within reach
+			The cut comes with them, at 200% damage
+			'''
+	}
+
+	LightningThrust: {
+		DisplayName: Thunder
+		Description: Three lightning thrusts in a line, too quick to tell apart
+	}
+
+	ChainSpark: {
+		DisplayName: Discharge
+		Description: One spark that jumps on through as many as five enemies
+	}
+
+	Thunderhead: {
+		DisplayName: Thunderhead
+		Description: A cloud that hangs for eight seconds, electrifying whatever stands under it
+	}
+
+	VileHedge: {
+		DisplayName: Vile Hedge
+		Description: The whole hedge comes up at once, instead of one spine at a time
+	}
+
+	LooseBall: {
+		DisplayName: Loose Ball
+		Description: Four balls come off the chain and bounce around the place for seven seconds
+	}
+
+	RottedProngs: {
+		DisplayName: Rotted Prongs
+		Description: Three prongs driven out at once, every one of them leaving a bleed
+	}
+
+	BloodCloud: {
+		DisplayName: Blood Cloud
+		Description:
+			'''
+			A cloud of blood hangs there, bleeding whatever stands under it
+			While it lasts, you heal faster
+			'''
+	}
+
+	MeteorBeam: {
+		DisplayName: Meteor Beam
+		Description: Six piercing shots in a row, a wall of light that goes through everything
+	}
+
+	Crater: {
+		DisplayName: Crater
+		Description:
+			'''
+			A rock far too big comes down on the cursor for 300% damage
+			The ground it lands on stays glowing for a few seconds
+			'''
+	}
+
+	ShadowFlight: {
+		DisplayName: Shadow Flight
+		Description: Seven arrows of shadow that hunt by themselves and leave Cursed Inferno
+	}
+
+	Bloodletting: {
+		DisplayName: Bloodletting
+		Description:
+			'''
+			Five arrows that open wounds and leave them bleeding
+			The blood they draw comes back to you as life
+			'''
+	}
+
+	LooseMeat: {
+		DisplayName: Loose Meat
+		Description: Three balls come off the chain and bounce around the place for seven seconds
+	}
+
+	BurningArrow: {
+		DisplayName: Burning Arrow
+		Description:
+			'''
+			One arrow through three enemies at 180% damage
+			Pools of fire are left on the ground along its flight
+			'''
+	}
+
+	Phoenix: {
+		DisplayName: Phoenix
+		Description: Ten burning shots that hunt whatever stands closest
+	}
+
+	FireLoop: {
+		DisplayName: Fire Loop
+		Description:
+			'''
+			The boomerang bounces around the place for five seconds without stopping
+			And leaves a ring of fire standing where it went out
+			'''
+	}
+
+	ImpLegion: {
+		DisplayName: Imp Legion
+		Description: Five extra imps for twenty seconds, taking no minion room at all
+	}
+
+	MoltenSun: {
+		DisplayName: Molten Sun
+		Description:
+			'''
+			A molten sun hangs ahead of you burning everything for five seconds
+			Loose enemies nearby are dragged into it
+			'''
+	}
+
+	BurningLance: {
+		DisplayName: Burning Lance
+		Description: A piercing drive at 240% damage that sets alight whatever it runs through
+	}
+
+	FireBloom: {
+		DisplayName: Fire Bloom
+		Description: A flower that opens into eight petals of fire, each bouncing off the world
+	}
+}
+
+Projectiles: {
+	ThrownSpear.DisplayName: Thrown Spear
+	TripleStabProjectile.DisplayName: Triple Stab
+	UppercutSlashProjectile.DisplayName: Uppercut Slash
+	DimensionalRift.DisplayName: Dimensional Rift
+	IaidoDraw.DisplayName: Iaido
+	FrostSpear.DisplayName: Frost Spear
+	MushroomSpearThrown.DisplayName: Mushroom Spear
+	ExcaliburSlash.DisplayName: X-Calibur
+	QuintupleShotProjectile.DisplayName: Quintuple Shot
+	HeroSlash.DisplayName: Hero's Slash
+	HeroComboProjectile.DisplayName: Hero's Combo
+	GungnirCharge.DisplayName: Forceful Throw
+	GungnirSpear.DisplayName: Gungnir
+	LightBurst.DisplayName: Light Burst
+	KatanaIai.DisplayName: Iaijutsu
+	PhantomSlash.DisplayName: Phantom Slash
+	OrbitingYoyo.DisplayName: Orbiting Yoyo
+	FlailSlam.DisplayName: Seismic Slam
+	SeismicWave.DisplayName: Shockwave
+	RicochetBoomerang.DisplayName: Ricochet
+	SuppressingFireProjectile.DisplayName: Suppressing Fire
+	MagicOvercharge.DisplayName: Overcharge
+	SpellPage.DisplayName: Spell Page
+	LassoProjectile.DisplayName: Lasso
+	TunnelBore.DisplayName: Tunnel
+	FlairSnare.DisplayName: Water Prison
+	WaterPrison.DisplayName: Water Prison
+	SwarmKnife.DisplayName: Swarm Knife
+	HomingKnife.DisplayName: Shadowflame Knife
+	ShadowflameVolley.DisplayName: Swarm of Shadows
+	FlyingSlash.DisplayName: Flying Slash
+	TerragrimFlurry.DisplayName: Flying Slashes
+	SolarTether.DisplayName: Meteor Hunter
+	PulledMeteor.DisplayName: Meteor
+	ApocalypseSpear.DisplayName: Apocalypse
+	SpearRain.DisplayName: Rain of Spears
+	DaybreakCharge.DisplayName: Apocalypse
+	ZenithCircle.DisplayName: Sword Brothers
+	ZenithBlade.DisplayName: Sword Brother
+	LightSwordRain.DisplayName: Rain of Swords
+	LightSword.DisplayName: Sword of Light
+	PhantomCharge.DisplayName: Phantom Note
+	QuickSilverShots.DisplayName: Quick Silver
+	VortexBurst.DisplayName: KaBum
+	OnyxBurst.DisplayName: Onix Obsidian
+	ChargedShot.DisplayName: Charged Shot
+	PhantomLaser.DisplayName: Phantom Note
+	EclipseSlash.DisplayName: Total Eclipse
+	EclipseAbsoluteSlash.DisplayName: Absolute Eclipse
+	DarkTrail.DisplayName: Eclipse Streak
+	ThrownSaber.DisplayName: The Force
+	TerraPlant.DisplayName: Terraria
+	TerraGroundBeam.DisplayName: Terra Beam
+	ExcaliburExcelsius.DisplayName: X-Calibur Excelsius
+	WindGust.DisplayName: Gale
+	GolemPunch.DisplayName: Calidus
+	ChainStrike.DisplayName: Python
+	MedusaChain.DisplayName: Medusa
+	KnifeRain.DisplayName: Scarlet Rain
+	MadScourge.DisplayName: Mad Attack
+	FireWall.DisplayName: Wall of Fire
+	SpecialChargedShot.DisplayName: Charged Shot
+	PiercingDart.DisplayName: Piercing Dart
+	HeartStake.DisplayName: Stake Through the Heart
+	ClusterBombShot.DisplayName: Cluster Bomb
+	ClusterBolt.DisplayName: Cluster Bolt
+	BackdraftBurst.DisplayName: Backdraft
+	FlameCarpet.DisplayName: Pool of Flame
+	MeltdownJet.DisplayName: Meltdown
+	StarfallCall.DisplayName: Constellation
+	SupernovaCall.DisplayName: Supernova
+	SupernovaStar.DisplayName: Giant Star
+	SandstormVortex.DisplayName: Sandstorm
+	AvalancheBall.DisplayName: Avalanche
+	SugarSpray.DisplayName: Sugar Rush
+	NailPin.DisplayName: Pin Down
+	FlareMark.DisplayName: Target Flare
+	SteelStorm.DisplayName: Steel Storm
+	FrostSchool.DisplayName: Freezing School
+	FireBottle.DisplayName: Firebomb
+	FreeFireBurst.DisplayName: Free Fire
+	HarpoonHook.DisplayName: Hook
+	ToxicBurst.DisplayName: Toxic Bubble
+	ToxicCloud.DisplayName: Toxic Cloud
+	BlasterBeam.DisplayName: Siege
+	TotalPrism.DisplayName: Total Prism
+	OpenBarrel.DisplayName: Open Barrel
+	FlameBarrage.DisplayName: Barrage
+	BeeHiveTotem.DisplayName: Hive
+	GuardBreakerSwing.DisplayName: Guard Breaker
+	LavaFissure.DisplayName: Eruption
+	ThornRoots.DisplayName: Roots
+	RootSpike.DisplayName: Thorn
+	GiantSeed.DisplayName: Giant Seed
+	ShadowWave.DisplayName: Shadow Wave
+	KawaiBounce.DisplayName: Kawai Jump
+	FallingStarFlight.DisplayName: Falling Star
+	FlowBreaking.DisplayName: Flow Breaking
+	DeathCut.DisplayName: Death Cut
+	ChristmasTreeTotem.DisplayName: Christmas Tree
+	MasterKeySwing.DisplayName: Master Key
+	LightBladeCombo.DisplayName: Light Blade
+	BlizzardAura.DisplayName: Blizzard
+	ClubberSwing.DisplayName: Home Run
+	ArtSlash.DisplayName: Cut
+	ArtBolt.DisplayName: Spark
+	ArtZone.DisplayName: Zone
+	LeafCage.DisplayName: Leaf Cage
+}
+
+Buffs: {
+	DeepFreeze: {
+		DisplayName: Deep Freeze
+		Description: Frozen solid
+	}
+
+	Rallied: {
+		DisplayName: Rallied
+		Description: Your minions deal 30% more damage
+	}
+
+	Overdrive: {
+		DisplayName: Overdrive
+		Description: Your pickaxe mines a 3x3 area
+	}
+
+	FishersCall: {
+		DisplayName: Fisherman's Call
+		Description: 30% more fishing power
+	}
+
+	Trauma: {
+		DisplayName: Trauma
+		Description: Your hits confuse enemies
+	}
+
+	FinalCut: {
+		DisplayName: Final Cut
+		Description: 6x attack speed and double damage
+	}
+
+	Bubbled: {
+		DisplayName: Water Prison
+		Description: Held fast inside a bubble
+	}
+
+	Marked: {
+		DisplayName: Marked
+		Description: Takes 25% more damage from anything
+	}
+
+	Pinned: {
+		DisplayName: Pinned
+		Description: Nailed down, and barely able to move
+	}
+
+	FeedingFrenzy: {
+		DisplayName: Feeding Frenzy
+		Description: The Piranha Gun lets the whole school out with every shot
+	}
+
+	Trance: {
+		DisplayName: Trance
+		Description: Channelling costs no mana, and hits for 50% more
+	}
+
+	Sundered: {
+		DisplayName: Sundered
+		Description: Its armour counts for nothing
+	}
+
+	StarStep: {
+		DisplayName: Star Step
+		Description: Every swing carries you a hop toward the cursor
+	}
+
+	DarkOmen: {
+		DisplayName: Dark Omen
+		Description: Every swing throws a wave of shadow
+	}
+
+	BloodThirst: {
+		DisplayName: Blood Thirst
+		Description: Every hit gives back part of the damage as life
+	}
+
+	Locked: {
+		DisplayName: Locked
+		Description: Everything it takes is being counted
+	}
+
+	Guarding: {
+		DisplayName: Guarding
+		Description: Blows are turned aside and handed back
+	}
+
+	OreSight: {
+		DisplayName: Hallowed Sight
+		Description: The ore, the traps and the enemies around you all show up
+	}
+
+	GoldenNose: {
+		DisplayName: Nose for Gold
+		Description: An arrow points at the nearest gold
+	}
+}
+
+Items: {
+	DebugMedallion: {
+		DisplayName: Debug Medallion
+		Tooltip: Arts of War have no cooldown
+	}
+
+	WarEmblem: {
+		DisplayName: War Emblem
+		Tooltip:
+			'''
+			Unlocks the Arts of War: hold a weapon and press F, or the middle mouse button
+			With MultiEquip running, the middle button belongs to it and only F is left
+			Press Q to switch the twin arts between one after the other and all at once
+			'''
+	}
+}

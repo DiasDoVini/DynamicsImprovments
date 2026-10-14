@@ -1,0 +1,8 @@
+author = Vini
+version = 0.1
+displayName = Dynamics Improvements
+homepage =
+description = Adiciona e melhora mecanicas do jogo, comecando pelas Artes da Guerra: ataques especiais para armas.
+modReferences = AstralFx
+side = Both
+buildIgnore = *.csproj, *.user, *.sln, obj\*, bin\*, .vs\*, .git\*, .gitignore, *.md, *.ps1, Shaders\*

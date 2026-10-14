@@ -1,0 +1,67 @@
+Dynamics Improvements adiciona e melhora mecanicas do Terraria.
+
+Artes da Guerra: equipe o Emblema de Guerra (10 madeiras + 10 pedras numa bancada), segure uma arma e aperte F ou o botao do meio do mouse.
+Com o MultiEquip ligado, o botao do meio e dele e sobra so o F.
+As artes das armas iguais do MultiEquip disparam junto: aperte Q para alternar entre uma apos a outra e todas ao mesmo tempo, cada uma feita por um clone.
+
+Genericas:
+- Lancas: Arremessar Lanca.
+- Espadas curtas: Estocada Tripla.
+- Espadas longas: Uppercut Slash.
+- Arcos: Tiro Quintuplo.
+- Ioios: Orbita.
+- Manguais: Martelada Sismica.
+- Bumerangues: Ricochete.
+- Metralhadoras e varias armas de fogo (pistolas, espingardas, fuzis): Rajada Supressora.
+- Lanca-foguetes: Rocket Jump.
+- Cajados magicos: Sobrecarga (segure para carregar).
+- Livros de magia: Tempestade de Paginas.
+- Cajados de invocacao: Investida.
+- Chicotes: Laco.
+
+Ferramentas (focadas em exploracao e mineracao):
+- Picaretas: Tunel.
+- Machados: Timber!
+- Martelos: Demolicao.
+- Brocas e motosserras: Sobremarcha.
+- Redes de inseto: Varredura.
+- Varas de pesca: Chamado do Pescador.
+
+Exclusivas:
+- Muramasa: Dimensional Slash.
+- Katana: Iaijutsu.
+- Polo Norte: Instant Freeze.
+- Lanca de Cogumelo: Mushroom Madness.
+- Excalibur: Sacred Treasure X-Calibur (segure para carregar).
+- Espada Encantada: Hero's Combo.
+- Gungnir: Forceful Throw (segure para carregar).
+- Lamina da Noite: Eclipse Total.
+- Verdadeira Lamina da Noite: Eclipse Absoluto.
+- Verdadeira Excalibur: X-Calibur Excelsius.
+- Lamina da Terra: Terraria.
+- Sabres e laminas de luz: A Forca.
+- Guarda-chuva: Vendaval.
+- Punho de Golem: Calidus.
+- Canhao do Nocaute: Trauma.
+- Faca com Corrente: Python.
+- Guilhotinas com Corrente: Medusa.
+- Facas de Vampiro: Chuva Escarlate.
+- Tormento do Corruptor: Mad Attack.
+- Lamina do Cavaleiro: Hellowen.
+- Mangual-Dragao: Water Prision.
+- Faca Voadora: Enxame.
+- Faca das Chamas das Sombras: Enxame das Sombras.
+- Terragrim: Flying Slashes.
+- Arkhalis: Final Cut.
+- Erupcao Solar: Meteore Hunter (segure para carregar; 5s no maximo para sobrecarregar).
+- Nascer do Sol: Apocalipse (segure para carregar).
+- Zenite: Sword Brothers (segure para manter as espadas girando).
+- Fantasma da Fenix: Fenix Nova.
+- Fantasma: Phantom Note.
+- Revolver: Quick Silver (segure para carregar).
+- Xenopopper: Bubble Hell.
+- Espingarda do Vortice: KaBum.
+- Detonador Onix: Onix Obsidian.
+- Espingarda de 4 Canos: Charged Shot (segure para carregar).
+
+Inclui o Medalhao de Debug (feito com 1 bloco de terra): equipado, remove o tempo de espera das artes.

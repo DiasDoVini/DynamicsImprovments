@@ -1,0 +1,2080 @@
+Keybinds: {
+	WeaponArt.DisplayName: Arte da Guerra
+	ToggleArtMode.DisplayName: Modo das Artes Conjuntas
+}
+
+WeaponArts: {
+	Tooltip: Arte da Guerra: {0} [{1}]
+	NeedsEmblem: Precisa do Emblema de Guerra
+	ModeSequential: Artes das armas iguais: uma após a outra
+	ModeSimultaneous: Artes das armas iguais: todas juntas, cada uma por um clone
+
+	ThrowSpear: {
+		DisplayName: Arremessar Lança
+		Description: Arremessa a lança causando 150% de dano, perfurando até 3 inimigos
+	}
+
+	TripleStab: {
+		DisplayName: Estocada Tripla
+		Description: Três estocadas rápidas; a última alcança mais longe e causa 175% de dano
+	}
+
+	UppercutSlash: {
+		DisplayName: Uppercut Slash
+		Description: Salta com um corte de baixo para cima causando 175% de dano
+	}
+
+	DimensionalSlash: {
+		DisplayName: Dimensional Slash
+		Description:
+			'''
+			Rasga uma esfera de espaço cortado no cursor, até três vezes o seu alcance
+			Uma rajada de cortes causa 75% de dano cada, e um corte final causa 225%
+			'''
+	}
+
+	InstantFreeze: {
+		DisplayName: Instant Freeze
+		Description:
+			'''
+			Arremessa a lança numa explosão de gelo, congelando os inimigos atingidos por 8 segundos
+			Chefes sofrem congelamento leve (Queimadura de Gelo) em vez disso
+			'''
+	}
+
+	MushroomMadness: {
+		DisplayName: Mushroom Madness
+		Description: Arremessa a lança, deixando um rastro de cogumelos e confundindo os inimigos atingidos
+	}
+
+	SacredTreasureXCalibur: {
+		DisplayName: Sacred Treasure X-Calibur
+		Description:
+			'''
+			Segure para reunir luz e solte para descer uma lâmina de luz
+			Quanto maior a carga, maior e mais forte a lâmina (200% a 500% de dano)
+			'''
+	}
+
+	QuintupleShot: {
+		DisplayName: Tiro Quíntuplo
+		Description: Dispara cinco tiros em rápida sequência
+	}
+
+	HerosCombo: {
+		DisplayName: Hero's Combo
+		Description:
+			'''
+			Um combo de cinco golpes, cada um lançando um corte de luz para frente
+			O golpe final lança um corte enorme causando 250% de dano
+			'''
+	}
+
+	ForcefulThrow: {
+		DisplayName: Forceful Throw
+		Description:
+			'''
+			Segure para subir no ar e puxar a lança para trás, solte para arremessá-la no cursor
+			Explode em luz onde atingir
+			Quanto maior a carga, mais rápido e mais forte o arremesso (200% a 500% de dano)
+			'''
+	}
+
+	Iaijutsu: {
+		DisplayName: Iaijutsu
+		Description:
+			'''
+			Teleporta para frente atravessando o que estiver no caminho, invulnerável durante a investida
+			Cada teleporte deixa um corte suspenso para trás, causando 80% de dano cada
+			'''
+	}
+
+	Orbit: {
+		DisplayName: Órbita
+		Description: Três ioiôs giram em volta de você por 5 segundos, rebatendo projéteis fracos
+	}
+
+	SeismicSlam: {
+		DisplayName: Martelada Sísmica
+		Description: Gira o mangual acima da cabeça e bate no chão, criando uma onda de choque que joga os inimigos para cima
+	}
+
+	Ricochet: {
+		DisplayName: Ricochete
+		Description: Arremessa um bumerangue que quica entre até 5 inimigos causando 120% de dano antes de voltar
+	}
+
+	SuppressingFire: {
+		DisplayName: Rajada Supressora
+		Description: Dispara 20 tiros no cursor sem gastar munição
+	}
+
+	RocketJump: {
+		DisplayName: Rocket Jump
+		Description: Explode o chão no cursor causando 150% de dano e lança você para o lado oposto
+	}
+
+	Overcharge: {
+		DisplayName: Sobrecarga
+		Description:
+			'''
+			Segure para despejar mana no cajado e solte para um feitiço sobrecarregado
+			Quanto maior a carga, mais projéteis, maiores e mais fortes (150% a 300% de dano)
+			'''
+	}
+
+	PageStorm: {
+		DisplayName: Tempestade de Páginas
+		Description: Quatro páginas giram em volta de você por 5 segundos, lançando o feitiço do livro com 60% de dano
+	}
+
+	Rally: {
+		DisplayName: Investida
+		Description: Todos os lacaios avançam no cursor e causam 30% mais dano por 5 segundos
+	}
+
+	Lasso: {
+		DisplayName: Laço
+		Description: Lança uma corda que puxa inimigos leves até você, ou puxa você até os pesados
+	}
+
+	TunnelDig: {
+		DisplayName: Túnel
+		Description: Escava um túnel de três blocos de largura na direção do cursor; picaretas melhores cavam mais longe
+	}
+
+	Timber: {
+		DisplayName: Timber!
+		Description: Derruba a árvore inteira no cursor, junta o que ela soltar e replanta com uma bolota
+	}
+
+	Demolish: {
+		DisplayName: Demolição
+		Description: Quebra as paredes de fundo em volta do cursor
+	}
+
+	ToolOverdrive: {
+		DisplayName: Sobremarcha
+		Description: Por 5 segundos sua picareta minera uma área de 3x3 de uma vez
+	}
+
+	NetSweep: {
+		DisplayName: Varredura
+		Description: Pega todas as criaturas em volta de você de uma vez
+	}
+
+	FishermansCall: {
+		DisplayName: Chamado do Pescador
+		Description: 30% mais poder de pescaria por 3 minutos
+	}
+
+	TotalEclipse: {
+		DisplayName: Eclipse Total
+		Description:
+			'''
+			Teleporta acima do inimigo mais próximo e desce cortando, causando 250% de dano
+			O corte deixa um rastro escuro no ar por 2 segundos, e você volta para onde estava
+			'''
+	}
+
+	AbsoluteEclipse: {
+		DisplayName: Eclipse Absoluto
+		Description:
+			'''
+			Quatro teleportes com corte em sequência, 220% de dano cada
+			Os rastros são cósmicos, duram 4 segundos e cortam quem estiver neles
+			'''
+	}
+
+	TheForce: {
+		DisplayName: A Força
+		Description: Arremessa a lâmina girando atrás do cursor por 4 segundos, desviando tiros inimigos
+	}
+
+	TerrariaArt: {
+		DisplayName: Terraria
+		Description: Crava a espada no chão; feixes da luz dela brotam do chão em volta de você
+	}
+
+	XCaliburExcelsius: {
+		DisplayName: X-Calibur Excelsius
+		Description:
+			'''
+			Ergue a espada enquanto feixes de arco-íris se juntam num único feixe de luz acima dela
+			Assim que eles se unem, desce uma lâmina de luz e céu cósmico, 1,8 vez a da Excalibur
+			'''
+	}
+
+	Gale: {
+		DisplayName: Vendaval
+		Description: Um vendaval nos seus pés te lança a seis pulos de altura
+	}
+
+	Calidus: {
+		DisplayName: Calidus
+		Description: Seis punhos de pedra surgem acima de você e socam um inimigo próximo cada, com 140% de dano
+	}
+
+	TraumaArt: {
+		DisplayName: Trauma
+		Description: Por 5 segundos, cada golpe seu deixa o inimigo confuso
+	}
+
+	Python: {
+		DisplayName: Python
+		Description: A lâmina com corrente sobe do chão sob o inimigo mais próximo, causando 160% de dano
+	}
+
+	Medusa: {
+		DisplayName: Medusa
+		Description: As lâminas com corrente atacam de baixo e de cima enquanto você segurar a tecla
+	}
+
+	ScarletRain: {
+		DisplayName: Chuva Escarlate
+		Description: Facas caem do céu sobre o cursor
+	}
+
+	MadAttack: {
+		DisplayName: Mad Attack
+		Description: Arremessa o Tormento para baixo; ele se divide em 15 projéteis em vez de 3
+	}
+
+	Halloween: {
+		DisplayName: Hellowen
+		Description: Duas paredes de fogo avançam para os lados, queimando quem estiver no caminho
+	}
+
+	WaterPrisonArt: {
+		DisplayName: Water Prision
+		Description: A cabeça do mangual gruda no primeiro inimigo que encostar e o prende numa bolha que causa dano constante, enquanto você segurar a tecla
+	}
+
+	Swarm: {
+		DisplayName: Enxame
+		Description: Cinco facas em vez de uma, todas obedecendo ao cursor por 4 segundos
+	}
+
+	ShadowSwarm: {
+		DisplayName: Enxame das Sombras
+		Description: Oito facas lançadas em sequência, cada uma caçando o inimigo mais próximo
+	}
+
+	FlyingSlashes: {
+		DisplayName: Flying Slashes
+		Description: Lança os cortes da própria arma na direção do cursor enquanto você segurar a tecla
+	}
+
+	FinalCutArt: {
+		DisplayName: Final Cut
+		Description: Por 2 minutos você ataca 6 vezes mais rápido e causa o dobro de dano
+	}
+
+	MeteorHunter: {
+		DisplayName: Meteore Hunter
+		Description:
+			'''
+			Lança a erupção para além do topo do céu; solte para puxar um meteoro até o cursor
+			Quanto mais tempo segurar, maior o meteoro, e segurar cinco segundos além do máximo o sobrecarrega:
+			um meteoro muito maior, com 150% mais dano, que leva o chão junto
+			'''
+	}
+
+	Apocalypse: {
+		DisplayName: Apocalipse
+		Description:
+			'''
+			Segure para carregar uma lança que distorce o ar em volta dela
+			Onde ela bate, chovem de 10 a 50 lanças, uma após a outra, conforme a carga
+			'''
+	}
+
+	SwordBrothers: {
+		DisplayName: Sword Brothers
+		Description:
+			'''
+			As espadas que formam a Zenite surgem em volta de você uma a uma e giram, cada vez mais rápido
+			Ao soltar, elas voam em linha reta, e por 5 segundos chovem espadas de luz que explodem ao cair
+			'''
+	}
+
+	PhoenixNova: {
+		DisplayName: Fênix Nova
+		Description: Cinco fênix de uma vez em vez de uma
+	}
+
+	QuickSilver: {
+		DisplayName: Quick Silver
+		Description:
+			'''
+			Segure para firmar a mira e dispare seis tiros seguidos
+			Quanto mais firme, mais agrupados eles saem, e com a carga cheia o último é crítico garantido
+			'''
+	}
+
+	BubbleHell: {
+		DisplayName: Bubble Hell
+		Description: Cinco disparos de uma vez gastando uma munição só: cerca de vinte bolhas no ar
+	}
+
+	KaBum: {
+		DisplayName: KaBum
+		Description: Uma rajada só de foguetes, cada um te empurrando para trás
+	}
+
+	OnixObsidian: {
+		DisplayName: Onix Obsidian
+		Description: Uma rajada só de tiros sombrios, cada um te empurrando para trás
+	}
+
+	ChargedShotArt: {
+		DisplayName: Charged Shot
+		Description:
+			'''
+			Segure para carregar os quatro canos e solte para uma parede de chumbo
+			Quanto maior a carga, mais disperso e mais forte o tiro, e maior o recuo
+			'''
+	}
+
+	PhantomNote: {
+		DisplayName: Phantom Note
+		Description:
+			'''
+			Segure para carregar o tiro: quanto mais carregado, mais fino e mais forte o laser
+			A câmera se desloca na direção do cursor enquanto você mira, como nas armas de precisão
+			'''
+	}
+
+	SpecialCharge: {
+		DisplayName: Charged Shot
+		Description:
+			'''
+			Segure para comprimir o tiro e solte: o projétil sai maior, mais rápido e até 300% mais forte
+			Vale para qualquer arma de munição especial, seja estrela, dardo, prego ou abóbora
+			'''
+	}
+
+	Constellation: {
+		DisplayName: Constelação
+		Description:
+			'''
+			Chama de 5 a 15 estrelas do céu sobre o cursor, conforme a carga
+			Cada estrela custa uma estrela caída e causa 150% de dano
+			'''
+	}
+
+	Supernova: {
+		DisplayName: Supernova
+		Description:
+			'''
+			Despenca uma estrela gigante sobre o cursor, que explode num anel de estrelas menores
+			Custa várias estrelas caídas e causa de 400% a 900% de dano conforme a carga
+			'''
+	}
+
+	Sandstorm: {
+		DisplayName: Tempestade de Areia
+		Description:
+			'''
+			Solta um redemoinho de areia que avança puxando os inimigos para dentro
+			Gasta oito cargas de areia e deposita a areia gasta no chão ao se desfazer
+			'''
+	}
+
+	PiercingDartArt: {
+		DisplayName: Dardo Perfurante
+		Description:
+			'''
+			Segure para comprimir um dardo que atravessa toda uma fila de inimigos
+			Causa até 350% de dano e triplica a duração do efeito da munição
+			'''
+	}
+
+	Backdraft: {
+		DisplayName: Backdraft
+		Description:
+			'''
+			Acumula pressão no tanque e solta um leque largo de fogo de uma vez
+			Deixa poças de chamas no chão à frente, e queima bastante gel
+			'''
+	}
+
+	Meltdown: {
+		DisplayName: Meltdown
+		Description:
+			'''
+			Mantém um jato de fogo enquanto a tecla estiver pressionada, por até cinco segundos
+			Quanto mais tempo queimando, mais dano o jato causa, e o alvo derrete com Ícor
+			'''
+	}
+
+	Greed: {
+		DisplayName: Ganância
+		Description:
+			'''
+			Dispara dezoito moedas de uma só vez, cada uma com 150% de dano
+			As moedas que não acertam ninguém caem no chão e podem ser recolhidas
+			'''
+	}
+
+	TargetFlare: {
+		DisplayName: Sinalizador de Alvo
+		Description:
+			'''
+			O sinalizador persegue o inimigo mais próximo e queima nele por doze segundos
+			O alvo marcado fica visível e recebe 25% a mais de dano de qualquer fonte
+			'''
+	}
+
+	ClusterBomb: {
+		DisplayName: Bomba Cluster
+		Description:
+			'''
+			Segure para comprimir um virote que voa em arco e explode onde cair
+			A explosão se parte em até 22 estilhaços para todos os lados
+			'''
+	}
+
+	Avalanche: {
+		DisplayName: Avalanche
+		Description:
+			'''
+			Solta uma bola de neve que rola pelo chão crescendo sem parar
+			Quanto maior ela fica, mais dano e mais empurrão causa
+			'''
+	}
+
+	SugarRush: {
+		DisplayName: Açúcar Puro
+		Description: Jorro de vinte e dois doces que quicam por todo o cenário
+	}
+
+	Harvest: {
+		DisplayName: Colheita
+		Description:
+			'''
+			Lança cinco abóboras em arco, cada uma um pouco mais longe que a anterior
+			Elas caem em sequência e as explosões correm pelo chão
+			'''
+	}
+
+	StakeThroughTheHeart: {
+		DisplayName: Estaca no Coração
+		Description:
+			'''
+			Segure para comprimir uma estaca perfurante de até 300% de dano
+			Contra inimigos abaixo da metade da vida, o dano é até 150% maior
+			'''
+	}
+
+	PinDown: {
+		DisplayName: Pregar no Lugar
+		Description:
+			'''
+			Rajada de doze pregos que prendem os inimigos no lugar por cinco segundos
+			Ao fim da rajada, os pregos cravados explodem com 250% de dano
+			'''
+	}
+
+	Purify: {
+		DisplayName: Purificação
+		Description:
+			'''
+			Converte de uma vez um círculo de quinze blocos de raio ao redor do cursor
+			Usa a solução carregada na arma e gasta seis unidades
+			'''
+	}
+
+	ThrownVolley: {
+		DisplayName: Salva de Arremesso
+		Description:
+			'''
+			Arremessa até sete de uma vez, num leque largo à frente
+			Cada uma causa 130% de dano e perfura dois inimigos a mais
+			'''
+	}
+
+	CarpetBomb: {
+		DisplayName: Bombardeio
+		Description:
+			'''
+			Arremessa até cinco bombas, cada uma mais longe que a anterior
+			As explosões caminham pelo chão em vez de se amontoarem num ponto só
+			'''
+	}
+
+	SteelStormArt: {
+		DisplayName: Tempestade de Aço
+		Description: Vinte shurikens em sequência, seguindo o cursor, com 120% de dano cada
+	}
+
+	Minefield: {
+		DisplayName: Campo Minado
+		Description:
+			'''
+			Espalha até doze bolas espinhosas pelo chão à frente, com 140% de dano
+			Elas ficam onde pararem por trinta segundos, e não por alguns instantes
+			'''
+	}
+
+	RoyalSwarm: {
+		DisplayName: Enxame Real
+		Description:
+			'''
+			Três beenades ao mesmo tempo, com 140% de dano cada
+			A colmeia responde junto: mais catorze abelhas saem com elas
+			'''
+	}
+
+	FreezingSchool: {
+		DisplayName: Cardume Congelante
+		Description:
+			'''
+			Catorze peixes-punhal em sequência, com 130% de dano cada
+			Cada acerto congela o inimigo no lugar por um segundo e meio
+			'''
+	}
+
+	Skewer: {
+		DisplayName: Espeto
+		Description:
+			'''
+			Seis dardos de osso cravados quase no mesmo ponto, com 150% de dano
+			Tudo que fica cravado dura o triplo do tempo
+			'''
+	}
+
+	SeaOfFlames: {
+		DisplayName: Mar de Chamas
+		Description:
+			'''
+			Três garrafas em arco que se quebram onde caem
+			O chão fica em chamas por vários segundos no lugar da quebra
+			'''
+	}
+
+	Baptism: {
+		DisplayName: Batismo
+		Description:
+			'''
+			Cinco frascos num leque, cada um jogado um pouco mais longe
+			Converte todo um trecho de terreno de uma vez, em vez de um frasco por vez
+			'''
+	}
+
+	FreeFire: {
+		DisplayName: Fogo Livre
+		Description:
+			'''
+			Quinze disparos da própria arma em sequência, seguindo o cursor, com 120% de dano
+			Arma sem munição não tem o que gastar: o preço é só o tempo de espera
+			'''
+	}
+
+	Grapple: {
+		DisplayName: Fisgada
+		Description:
+			'''
+			Arremessa o arpão com 250% de dano, preso a uma linha
+			Cravado num inimigo, arrasta ele até você; cravado no cenário, puxa você até lá
+			'''
+	}
+
+	Frenzy: {
+		DisplayName: Frenesi
+		Description:
+			'''
+			Por doze segundos, cada disparo solta mais piranhas de uma vez
+			Até dez delas podem ficar agarradas ao mesmo tempo
+			'''
+	}
+
+	ToxicTide: {
+		DisplayName: Maré Tóxica
+		Description:
+			'''
+			Dez bolhas de uma vez num leque largo, com 130% de dano cada
+			Onde cada uma estoura fica uma nuvem de gás envenenando quem entrar
+			'''
+	}
+
+	CoatOfPaint: {
+		DisplayName: Mão de Tinta
+		Description:
+			'''
+			Pinta de uma vez blocos e paredes num círculo de doze blocos de raio
+			Usa a tinta do inventário, doze unidades; sem tinta, vale a cor aleatória da arma
+			'''
+	}
+
+	Party: {
+		DisplayName: Festa
+		Description:
+			'''
+			Uma explosão de cinquenta confetes, que não causa dano nenhum
+			Os inimigos por perto ficam confusos por seis segundos, e você fica com sorte por meio minuto
+			'''
+	}
+
+	TranceArt: {
+		DisplayName: Transe
+		Description:
+			'''
+			Por oito segundos, canalizar não gasta mana nenhuma
+			E enquanto durar, a magia canalizada causa 50% a mais de dano
+			'''
+	}
+
+	GuidedSalvo: {
+		DisplayName: Salva Guiada
+		Description: Três mísseis do próprio bastão de uma vez, com 150% de dano cada, caçando alvos sozinhos
+	}
+
+	AshTrail: {
+		DisplayName: Rastro de Cinzas
+		Description:
+			'''
+			Um míssil do próprio bastão com 200% de dano que deixa o chão em chamas por onde passa
+			Ele caça alvos sozinho e explode ao fim do percurso
+			'''
+	}
+
+	Prism: {
+		DisplayName: Prisma
+		Description: Cinco arco-íris do próprio bastão, abrindo em leque e caçando alvos sozinhos, com 130% de dano cada
+	}
+
+	OpenBarrelArt: {
+		DisplayName: Cano Aberto
+		Description:
+			'''
+			Quarenta lasers na cadência máxima, sem a aceleração de sempre
+			Cada tiro ainda ricocheteia em até dois inimigos seguintes
+			'''
+	}
+
+	Siege: {
+		DisplayName: Assédio
+		Description:
+			'''
+			Feixe contínuo enquanto a tecla estiver pressionada, por até cinco segundos
+			Quanto mais tempo o feixe fica no mesmo lugar, mais fundo ele corta
+			'''
+	}
+
+	StoneGaze: {
+		DisplayName: Olhar de Pedra
+		Description:
+			'''
+			Um olhar que petrifica tudo num raio grande por cinco segundos
+			Quem estiver no alcance ainda leva 200% de dano na hora
+			'''
+	}
+
+	TotalPrismArt: {
+		DisplayName: Prisma Total
+		Description:
+			'''
+			Doze feixes em vez de seis, e cada um persegue um inimigo diferente
+			Sem inimigos por perto, eles varrem a frente do personagem
+			'''
+	}
+
+	Battery: {
+		DisplayName: Bateria
+		Description:
+			'''
+			Planta três sentinelas de uma vez, acima do limite normal, com 150% de dano
+			Elas ficam de pé por meio minuto e somem antes das que você colocou na mão
+			'''
+	}
+
+	TrapChain: {
+		DisplayName: Corrente de Armadilhas
+		Description:
+			'''
+			Cinco armadilhas enfileiradas com 130% de dano
+			Quando uma detona, a linha inteira detona junto
+			'''
+	}
+
+	Storm: {
+		DisplayName: Tempestade
+		Description:
+			'''
+			Uma aura com duas vezes e meia o raio e o dobro do dano
+			Quem entra nela ainda sai eletrificado
+			'''
+	}
+
+	BallistaVolley: {
+		DisplayName: Salva de Balistas
+		Description:
+			'''
+			Três balistas plantadas juntas, com 140% de dano
+			Nenhuma espera por alvo: cada uma solta um virote perfurante na hora
+			'''
+	}
+
+	Barrage: {
+		DisplayName: Barragem
+		Description:
+			'''
+			Por dois segundos, cada torre Flameburst sua dispara sem pausa no cursor
+			Sem nenhuma torre de pé, o próprio cajado atira no lugar delas
+			'''
+	}
+
+	Brood: {
+		DisplayName: Ninhada
+		Description: Planta o ninho e solta oito aranhas junto, todas com 140% de dano
+	}
+
+	ThreeHeads: {
+		DisplayName: Três Cabeças
+		Description: Três hidras plantadas no mesmo ponto, com 150% de dano cada
+	}
+
+	CrystalPrism: {
+		DisplayName: Prisma Cristalino
+		Description:
+			'''
+			Planta o cristal e varre o chão com seis explosões em linha
+			A varredura vai na direção para onde você está mirando
+			'''
+	}
+
+	TwinPortals: {
+		DisplayName: Portal Duplo
+		Description: Abre dois portais lado a lado, cada um com 140% de dano
+	}
+
+	WatchfulEye: {
+		DisplayName: Olho Vigilante
+		Description: Dois Houndius quase do dobro do tamanho, cada um com o dobro do dano
+	}
+
+	Hive: {
+		DisplayName: Colmeia
+		Description: Planta uma colmeia que cospe abelhas em quem chegar perto, por quinze segundos
+	}
+
+	GuardBreaker: {
+		DisplayName: Quebra-Guarda
+		Description:
+			'''
+			Um golpe lento e pesado, erguido com as duas mãos, com 300% de dano
+			Quem apanha fica dez segundos sem armadura que preste
+			'''
+	}
+
+	StarStepArt: {
+		DisplayName: Passo Estelar
+		Description:
+			'''
+			Por dez segundos, cada golpe te leva num pulo na direção do cursor
+			E deixa uma estrela da própria espada onde você estava
+			'''
+	}
+
+	Eruption: {
+		DisplayName: Erupção
+		Description: Abre uma fenda que corre pelo chão à frente, cuspindo lava a cada passo
+	}
+
+	Roots: {
+		DisplayName: Raízes
+		Description:
+			'''
+			Espinhos brotam do chão numa linha à frente, com 150% de dano
+			Quem eles pegam fica preso no lugar e envenenado
+			'''
+	}
+
+	GiantSeedArt: {
+		DisplayName: Semente Gigante
+		Description: Arremessa uma semente enorme que estoura em trinta espinhos para todos os lados
+	}
+
+	DarkOmenArt: {
+		DisplayName: Presságio Sombrio
+		Description: Por oito segundos, cada golpe solta uma onda de sombra que amaldiçoa quem toca
+	}
+
+	BloodThirstArt: {
+		DisplayName: Sede de Sangue
+		Description:
+			'''
+			Por oito segundos, cada acerto devolve 10% do dano causado em vida
+			E deixa o alvo sangrando
+			'''
+	}
+
+	KawaiJump: {
+		DisplayName: Kawai Jump
+		Description:
+			'''
+			Você vira um dos gatos da espada: quica pelo chão e pelas paredes deixando arco-íris
+			Ferir é encostar, e nada te machuca durante os quatro segundos
+			'''
+	}
+
+	FallingStar: {
+		DisplayName: Falling Star
+		Description:
+			'''
+			Você sobe ao céu como um cometa e voa para onde mirar por três segundos
+			No fim, desaba no chão numa explosão de luz com 450% de dano
+			'''
+	}
+
+	FlowBreakingArt: {
+		DisplayName: Flow Breaking
+		Description:
+			'''
+			Teleporta ao redor do inimigo mais próximo sete vezes seguidas
+			A cada parada, uma estocada reta atravessa ele
+			'''
+	}
+
+	DeathCutArt: {
+		DisplayName: Death Cut
+		Description:
+			'''
+			Um corte que cruza a tela inteira no eixo entre você e o cursor, com 400% de dano
+			Ele atravessa paredes, como a própria foice faz
+			'''
+	}
+
+	BadBoysList: {
+		DisplayName: Santa's Bad Boys List
+		Description:
+			'''
+			Planta uma árvore de natal que distribui debuffs aleatórios por vinte segundos
+			Quem já está na lista ganha carvão na cara em vez de presente
+			'''
+	}
+
+	Volley: {
+		DisplayName: Salva de Lascas
+		Description:
+			'''
+			Uma flecha puxada muito além do que o arco aguenta, com 140% de dano
+			Um punhado de lascas sai junto, espalhando-se pelo caminho
+			'''
+	}
+
+	Rivet: {
+		DisplayName: Rebite
+		Description: Você avança junto com a lâmina curta e quica de volta, com 180% de dano
+	}
+
+	CrookedShot: {
+		DisplayName: Flecha Torta
+		Description: Cinco flechas soltas torto demais, que se corrigem no ar e perseguem
+	}
+
+	ShieldBash: {
+		DisplayName: Empurrão de Ombro
+		Description:
+			'''
+			Um encontrão que manda tudo à frente voando e confuso
+			Quem bate no cenário leva o baque em cima
+			'''
+	}
+
+	HeavyShot: {
+		DisplayName: Tiro Pesado
+		Description: Uma flecha pesada que atravessa quatro inimigos e derruba quem acerta
+	}
+
+	CleanCut: {
+		DisplayName: Corte Limpo
+		Description:
+			'''
+			Um corte só, colocado em vez de desferido, com 260% de dano e crítico garantido
+			O mundo trava por um instante no momento em que ele passa
+			'''
+	}
+
+	SilverArrow: {
+		DisplayName: Flecha de Prata
+		Description: Uma flecha que persegue o alvo e crava crítico, com 280% de dano
+	}
+
+	LightFingers: {
+		DisplayName: Dedo Leve
+		Description: Marca todos os inimigos por perto: a partir daí, eles soltam moedas ao apanhar
+	}
+
+	GoldenArrow: {
+		DisplayName: Flecha Dourada
+		Description:
+			'''
+			Uma flecha forte acompanhada de uma chuva de moedas de prata
+			As moedas que erram caem no chão e podem ser recolhidas
+			'''
+	}
+
+	Splinter: {
+		DisplayName: Lascar
+		Description: A arma se estilhaça num leque de nove lascas e se refaz em seguida
+	}
+
+	Scrap: {
+		DisplayName: Sucata
+		Description: Um giro desengonçado que solta três cortes, um para cada lado
+	}
+
+	IronGuard: {
+		DisplayName: Guarda de Ferro
+		Description:
+			'''
+			Por três segundos, todo golpe recebido é aparado em vez de te acertar
+			Cada aparada devolve um corte valendo 250% do dano que você levaria
+			'''
+	}
+
+	TrueThrust: {
+		DisplayName: Estocada Certeira
+		Description: Uma estocada longa que atravessa até seis inimigos, sempre crítica
+	}
+
+	Fortune: {
+		DisplayName: Fortuna
+		Description:
+			'''
+			Atira catorze moedas de ouro de uma vez, com 130% de dano cada
+			As que não acertam ninguém caem no chão e podem ser recolhidas
+			'''
+	}
+
+	RawPrism: {
+		DisplayName: Prisma Bruto
+		Description: Três feixes que perseguem, na cor da gema cravada no cajado
+	}
+
+	MasterKey: {
+		DisplayName: Chave Mestra
+		Description:
+			'''
+			Ergue a espada e abre uma fechadura num raio grande ao redor
+			Todo o dano que os marcados levarem nos próximos três segundos volta neles de uma vez
+			'''
+	}
+
+	LightBlade: {
+		DisplayName: Lâmina de Luz
+		Description:
+			'''
+			Três golpes seguidos com uma lâmina duas vezes maior que a espada, que atravessa paredes
+			O último golpe solta o feixe que a arma estava segurando
+			'''
+	}
+
+	Blizzard: {
+		DisplayName: Nevasca
+		Description:
+			'''
+			Uma nevasca de dez segundos que anda junto com você
+			Quem entra nela queima de frio, e às vezes congela de vez
+			'''
+	}
+
+	HomeRun: {
+		DisplayName: Rebatida
+		Description:
+			'''
+			Uma rebatida que manda o inimigo voando pelos ares
+			Quanto mais longe ele voar, mais forte é o baque quando encontra o cenário
+			'''
+	}
+
+	Makahadoma: {
+		DisplayName: Makahadoma
+		Description:
+			'''
+			Congela o tempo por cinco segundos: inimigos param e os tiros ficam parados no ar
+			Só você se move; chefes ficam lentíssimos em vez de parados
+			'''
+	}
+
+	AroundTheWorld: {
+		DisplayName: Volta ao Mundo
+		Description:
+			'''
+			O fio é solto por inteiro e o ioiô dá uma volta completa em torno de você
+			Oito cortes, na cor do material de que o ioiô é feito
+			'''
+	}
+
+	MoltenVein: {
+		DisplayName: Veio de Fogo
+		Description:
+			'''
+			O veio inteiro de hellstone ou obsidiana sai de uma vez, até noventa blocos
+			E por dois minutos a lava deixa de ser problema
+			'''
+	}
+
+	HallowedSight: {
+		DisplayName: Visão Sagrada
+		Description:
+			'''
+			Por trinta segundos, uma luz mostra o minério ao redor
+			Armadilhas aparecem em vermelho e o que se move no escuro, em laranja
+			'''
+	}
+
+	GoldSense: {
+		DisplayName: Faro do Ouro
+		Description:
+			'''
+			Uma seta de moedas aponta para o ouro ou platina mais próximo, por um minuto
+			E o veio debaixo do cursor sai inteiro, se a picareta der conta dele
+			'''
+	}
+
+	RemoteDig: {
+		DisplayName: Escavação Espectral
+		Description: Cava uma área de sete por sete no cursor, sem precisar chegar perto
+	}
+
+	LunarBore: {
+		DisplayName: Perfuração Lunar
+		Description: Abre uma esfera de seis blocos de raio no cursor, com os drops inteiros
+	}
+
+	Regrowth: {
+		DisplayName: Rebrota
+		Description: Planta até vinte mudas na grama ao redor, devolvendo à selva o que foi tirado
+	}
+
+	Shaft: {
+		DisplayName: Poço
+		Description: Abre um poço de dois blocos de largura e vinte e dois de fundo debaixo do cursor
+	}
+
+	BoomerangRing: {
+		DisplayName: Roda de Bumerangues
+		Description: Seis bumerangues saem em círculo e quicam pelo cenário por seis segundos
+	}
+
+	LongReach: {
+		DisplayName: Alcance
+		Description: Uma estocada longa e perfurante com 200% de dano
+	}
+
+	BlackPowder: {
+		DisplayName: Pólvora Negra
+		Description:
+			'''
+			Toda a carga do cano de uma vez: doze bagos num leque fechado
+			O coice empurra você para trás
+			'''
+	}
+
+	Skyburst: {
+		DisplayName: Estouro no Céu
+		Description: Sete tiros e um clarão que fica queimando lá na frente
+	}
+
+	LashStorm: {
+		DisplayName: Chicotada Múltipla
+		Description: Oito chicotadas num leque, cobrindo tudo à frente
+	}
+
+	LesserCall: {
+		DisplayName: Chamado Menor
+		Description: Seis lacaios extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	DragonCoil: {
+		DisplayName: Dragão Duplo
+		Description: Mais dois dragões por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	RainbowFan: {
+		DisplayName: Leque de Cores
+		Description: Oito feixes coloridos que quicam pelo cenário por cinco segundos
+	}
+
+	RestlessFlame: {
+		DisplayName: Chama Inquieta
+		Description: Dez chamas que nascem ao seu redor, atravessam parede e amaldiçoam
+	}
+
+	SparkStorm: {
+		DisplayName: Faiscada
+		Description: Catorze faíscas que quicam pelo cenário, de fogo ou de gelo
+	}
+
+	OddSwing: {
+		DisplayName: Golpe Improvável
+		Description: Cinco cortes com o que quer que seja isso na sua mão
+	}
+
+	Minefield2: {
+		DisplayName: Campo Minado Marciano
+		Description: Seis minas enfileiradas à frente, ativas por dez segundos
+	}
+
+	Boarding: {
+		DisplayName: Abordagem
+		Description: Quatro golpes largos em leque, a abertura de todo abordador
+	}
+
+	AnchorHaul: {
+		DisplayName: Fisgar
+		Description: A âncora sai na corrente e arrasta até três inimigos para perto de você
+	}
+
+	PirateCrew: {
+		DisplayName: Tripulação
+		Description: Seis piratas extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	DarkReaping: {
+		DisplayName: Ceifa Negra
+		Description: Oito foices saem em roda atravessando parede, caçando por seis segundos
+	}
+
+	NeedleWall: {
+		DisplayName: Parede de Agulhas
+		Description: Dezoito agulhas lado a lado, saindo todas de uma vez
+	}
+
+	IceStorm: {
+		DisplayName: Tempestade de Gelo
+		Description: Vinte lascas de gelo caem sobre a área do cursor
+	}
+
+	SnowBarrage: {
+		DisplayName: Barragem de Neve
+		Description: Seis explosões geladas caminhando pelo chão à frente
+	}
+
+	FestiveThrow: {
+		DisplayName: Lembrancinha
+		Description: Sete doces atirados de lado, quicando pelo cenário por cinco segundos
+	}
+
+	RyderShot: {
+		DisplayName: Tiro na Vista
+		Description: Oito tiros rápidos em fila, aquele que sempre ia acertar o olho
+	}
+
+	Electrosphere: {
+		DisplayName: Eletrosfera
+		Description: Três campos elétricos parados ao redor do cursor por oito segundos
+	}
+
+	FoulWeather: {
+		DisplayName: Mau Tempo
+		Description: Nove frentes de tempestade que quicam pelo cenário por cinco segundos
+	}
+
+	WallFire: {
+		DisplayName: Fogo de Cobertura
+		Description: Quinze tiros seguidos, com a tela tremendo junto
+	}
+
+	LittleOnes: {
+		DisplayName: Os Pequenos
+		Description: Seis lacaios extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	EternityGuard: {
+		DisplayName: Guarda da Eternidade
+		Description:
+			'''
+			O jeito do Exército Antigo: guarda erguida por quatro segundos
+			Todo golpe recebido é aparado e devolvido
+			'''
+	}
+
+	DragonFury: {
+		DisplayName: Fúria do Dragão
+		Description: Dez golpes do dragão de uma vez, todos perseguindo
+	}
+
+	OpenTome: {
+		DisplayName: Tomo Aberto
+		Description: Doze páginas saem em roda e vão caçando por cinco segundos
+	}
+
+	WildZap: {
+		DisplayName: Zap Descontrolado
+		Description: Doze tiros, cada um decidindo por conta própria para onde vai
+	}
+
+	ChainRelease: {
+		DisplayName: Corrente Solta
+		Description: Cinco bolas soltas da corrente, quicando e deixando os inimigos confusos
+	}
+
+	DrumFire: {
+		DisplayName: Tambor Cheio
+		Description: Vinte tiros sem pausa, até o tambor acabar
+	}
+
+	LightShards: {
+		DisplayName: Cacos de Luz
+		Description: Catorze cacos de luz espalhados, todos caçando
+	}
+
+	FoulSpray: {
+		DisplayName: Jorro Imundo
+		Description: Cinco poças enfileiradas à frente, de ícor ou de chama amaldiçoada
+	}
+
+	HeavySwat: {
+		DisplayName: Pancada
+		Description:
+			'''
+			Uma pancada que manda tudo à frente voando
+			Quem encontra o cenário leva o baque em cima
+			'''
+	}
+
+	FishCharge: {
+		DisplayName: Investida do Peixe
+		Description: Você avança junto com a lança e ela atravessa tudo pela frente
+	}
+
+	IchorTide: {
+		DisplayName: Maré de Ícor
+		Description: Quatro poças de ícor enfileiradas à frente, derrubando a defesa de quem pisa
+	}
+
+	FalconFlurry: {
+		DisplayName: Rajada de Cortes
+		Description: Sete cortes curtos em todas as direções, rápidos demais para contar
+	}
+
+	ShardBurst: {
+		DisplayName: Chuva de Cacos
+		Description: Dezesseis cacos que quicam pelo cenário por quatro segundos
+	}
+
+	Downpour: {
+		DisplayName: Aguaceiro
+		Description: Uma chuva parada no ponto mirado, encharcando quem estiver embaixo
+	}
+
+	EndlessBolt: {
+		DisplayName: Ricochete Aquático
+		Description: Seis bolas de água que quicam por dez segundos sem perder velocidade
+	}
+
+	BatRoost: {
+		DisplayName: Revoada de Morcegos
+		Description: Doze morcegos flamejantes que caçam sozinhos
+	}
+
+	SpectralBeam: {
+		DisplayName: Feixe Espectral
+		Description: Cinco feixes que atravessam parede e tudo que estiver atrás dela
+	}
+
+	InfernoPit: {
+		DisplayName: Fosso Infernal
+		Description: Três fossos de fogo abertos ao redor do cursor, que ficam sete segundos
+	}
+
+	SoulHarvest: {
+		DisplayName: Ceifa das Almas
+		Description:
+			'''
+			Oito almas que atravessam parede caçando
+			O que elas trazem de volta vira vida para você
+			'''
+	}
+
+	PaladinThrow: {
+		DisplayName: Martelo do Paladino
+		Description:
+			'''
+			Três martelos quicando pelo cenário por sete segundos
+			E a guarda do paladino junto: resistência por oito segundos
+			'''
+	}
+
+	PerfectShot: {
+		DisplayName: Tiro Perfeito
+		Description:
+			'''
+			Um tiro só, com 400% de dano, crítico garantido e atravessando tudo
+			O mundo trava por um instante quando ele sai
+			'''
+	}
+
+	MagnetField: {
+		DisplayName: Campo Magnético
+		Description: Uma esfera parada por oito segundos eletrificando quem chegar perto
+	}
+
+	StormArc: {
+		DisplayName: Arco de Tempestade
+		Description: Catorze flechas de uma vez, num arco largo
+	}
+
+	CursedWall: {
+		DisplayName: Muro Amaldiçoado
+		Description: Uma parede de chama amaldiçoada de cinco andares, que fica oito segundos
+	}
+
+	ThousandCuts: {
+		DisplayName: Mil Cortes
+		Description:
+			'''
+			Catorze cortes em todas as direções, tão rápidos que o mundo trava
+			A arma mais rápida do jogo, mais rápida ainda
+			'''
+	}
+
+	DaggerFan: {
+		DisplayName: Leque de Adagas
+		Description: Nove adagas num leque, todas perseguindo e voltando
+	}
+
+	Bombardment: {
+		DisplayName: Bombardeio
+		Description: Seis explosões caminhando pelo chão à frente, uma depois da outra
+	}
+
+	MagnumRound: {
+		DisplayName: Calibre Pesado
+		Description: Um único tiro com 300% de dano que atravessa a fila inteira
+	}
+
+	Bramble: {
+		DisplayName: Sarça
+		Description: Espinhos sobem dos dois lados do personagem e ainda debaixo do cursor
+	}
+
+	LeafStorm: {
+		DisplayName: Tempestade de Folhas
+		Description: Vinte folhas de uma vez, todas caçando e envenenando
+	}
+
+	LooseFlower: {
+		DisplayName: Flor Solta
+		Description: Três flores soltas da vinha, quicando pelo cenário por sete segundos
+	}
+
+	JungleCall: {
+		DisplayName: Chamado da Selva
+		Description: Seis lacaios extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	HuntingAxe: {
+		DisplayName: Machado Caçador
+		Description: Cinco machados que perseguem sozinhos por oito segundos
+	}
+
+	HeatLance: {
+		DisplayName: Lança de Calor
+		Description: O feixe para de varrer e fica todo num ponto só, com dez tiros perfurantes
+	}
+
+	Landslide: {
+		DisplayName: Desmoronamento
+		Description: Seis pedras despencam sobre o cursor e a tela treme junto
+	}
+
+	TidalVolley: {
+		DisplayName: Maré
+		Description: Quinze flechas de uma vez, num leque fechado
+	}
+
+	Typhoon: {
+		DisplayName: Tufão
+		Description:
+			'''
+			A tempestade se junta num ponto só por seis segundos
+			Catorze lâminas saem do centro dela caçando
+			'''
+	}
+
+	SharkShoal: {
+		DisplayName: Cardume
+		Description: Seis tubarões extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	StarThrust: {
+		DisplayName: Estrela Perfurante
+		Description: Cinco estrelas arremessadas que perseguem e atravessam quatro inimigos
+	}
+
+	PrismFan: {
+		DisplayName: Leque Prismático
+		Description: Nove tiros num leque largo, todos caçando o que estiver por perto
+	}
+
+	EmpressGuard: {
+		DisplayName: Guarda da Imperatriz
+		Description: Seis lâminas da imperatriz por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	FullAuto: {
+		DisplayName: Automático
+		Description:
+			'''
+			Vinte e quatro tiros num segundo, com o recuo empurrando você para trás
+			A tela treme junto
+			'''
+	}
+
+	FlareWall: {
+		DisplayName: Parede de Chamas
+		Description: Dezesseis clarões caem de uma vez sobre a área do cursor
+	}
+
+	LunarCourt: {
+		DisplayName: Corte Lunar
+		Description: Cinco lacaios extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	Arcanum: {
+		DisplayName: Arcano
+		Description: Sete orbes saem em roda e vão caçando por sete segundos
+	}
+
+	TerrarianSwarm: {
+		DisplayName: Terrariano
+		Description: Dez ioiôs companheiros saem do fio de uma vez e caçam por dez segundos
+	}
+
+	Tentacles: {
+		DisplayName: Tentáculos
+		Description:
+			'''
+			O fio vira tentáculo e arrasta até três inimigos para perto
+			Quem é arremessado leva o baque ao encontrar o cenário
+			'''
+	}
+
+	Valkyrie: {
+		DisplayName: Valquíria
+		Description: O ioiô voa perseguindo e deixa nove penas caindo pelo caminho
+	}
+
+	LongChain: {
+		DisplayName: Corrente Longa
+		Description: O fio é solto por inteiro e varre a sala em cinco arcos
+	}
+
+	FrozenString: {
+		DisplayName: Fio Congelado
+		Description:
+			'''
+			Cinco nuvens de gelo enfileiradas à frente
+			Tudo no alcance congela por um segundo
+			'''
+	}
+
+	FlyingHive: {
+		DisplayName: Colmeia Voadora
+		Description: A colmeia se solta do fio e dezesseis abelhas saem atrás de quem estiver perto
+	}
+
+	BatFlight: {
+		DisplayName: Revoada
+		Description: Seis lacaios extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	RedTide: {
+		DisplayName: Maré Vermelha
+		Description:
+			'''
+			Uma poça de sangue fica sangrando quem estiver dentro por sete segundos
+			Enquanto ela dura, você se cura mais rápido
+			'''
+	}
+
+	LooseHead: {
+		DisplayName: Cabeça Solta
+		Description: Quatro cabeças se soltam do cabo e quicam pelo cenário por sete segundos
+	}
+
+	BloodFall: {
+		DisplayName: Chuva de Sangue
+		Description: Catorze gotas caem do céu sobre o cursor, todas fazendo sangrar
+	}
+
+	Terror: {
+		DisplayName: Terror
+		Description:
+			'''
+			Você some de vista por cinco segundos e sai com um corte de 400% de dano
+			Quem estava por perto perde a sua conta e fica confuso
+			'''
+	}
+
+	ToxicSpread: {
+		DisplayName: Caixa de Frascos
+		Description: Cinco frascos quebrados de uma vez, cobrindo a área de veneno
+	}
+
+	Shadowflame: {
+		DisplayName: Chama Sombria
+		Description: Oito chamas negras que perseguem e ainda saltam para o inimigo seguinte
+	}
+
+	WrenchToss: {
+		DisplayName: Chave Voadora
+		Description: Cinco chaves jogadas de lado, quicando pelo cenário e amassando armadura
+	}
+
+	Momentum: {
+		DisplayName: Ímpeto
+		Description:
+			'''
+			Uma corrida que ninguém acompanha, com a lâmina já para fora e três cortes pelo caminho
+			Você fica imune durante o arranque; o paládio ainda te cura depois
+			'''
+	}
+
+	Whirl: {
+		DisplayName: Rodopio
+		Description: O cabo gira e leva a sala junto por três segundos
+	}
+
+	PiercingBurst: {
+		DisplayName: Rajada Perfurante
+		Description: Oito tiros perfurantes num fôlego só
+	}
+
+	Petals: {
+		DisplayName: Pétalas
+		Description: Dez pétalas saem em roda e vão caçando o que estiver por perto
+	}
+
+	Reaping: {
+		DisplayName: Ceifar
+		Description: Uma foiçada larga com 220% de dano, e duas menores nas laterais
+	}
+
+	FloweringShot: {
+		DisplayName: Tiro Florido
+		Description: Quatro flechas que se abrem em pétalas perseguidoras no meio do caminho
+	}
+
+	Shockwave: {
+		DisplayName: Onda de Choque
+		Description:
+			'''
+			O golpe entra no chão e a rachadura corre para longe cuspindo o que encontra
+			A tela treme junto
+			'''
+	}
+
+	TridentThrow: {
+		DisplayName: Tridente
+		Description: Três lanças arremessadas lado a lado, cada uma atravessando cinco inimigos
+	}
+
+	Fragmentation: {
+		DisplayName: Fragmentação
+		Description: Três flechas e um punhado de estilhaços que quicam pelo cenário
+	}
+
+	Judgement: {
+		DisplayName: Julgamento
+		Description:
+			'''
+			Uma coluna de luz desce sobre o cursor com 180% de dano
+			Quem está embaixo dela fica cego por cinco segundos
+			'''
+	}
+
+	ChainedLight: {
+		DisplayName: Luz Encadeada
+		Description: A chicotada vira luz e salta entre até seis inimigos
+	}
+
+	HolyCharge: {
+		DisplayName: Carga Sagrada
+		Description: A investida que a lança pede, sem precisar de montaria; imune durante o arranque
+	}
+
+	RadiantDiscs: {
+		DisplayName: Discos Radiantes
+		Description: Seis discos de uma vez, quicando pelo cenário por quase sete segundos
+	}
+
+	TwinEyes: {
+		DisplayName: Olhos Gêmeos
+		Description: Dois de cada gêmeo por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	Hedge: {
+		DisplayName: Cerca Viva
+		Description:
+			'''
+			Gaiolas de folha crescem em volta de até quatro inimigos e se desfazem sozinhas
+			Só o espaço vazio é preenchido, e só o que nasceu é retirado depois
+			Quem voa e escapa da gaiola fica preso pelas raízes
+			'''
+	}
+
+	SporeCloud: {
+		DisplayName: Esporos
+		Description: Três nuvens de esporos enfileiradas à frente, envenenando quem entra
+	}
+
+	Sprout: {
+		DisplayName: Broto
+		Description: A estocada planta uma raiz, e a raiz sobe em espinhos à frente
+	}
+
+	LeafSwarm: {
+		DisplayName: Enxame de Folhas
+		Description: Doze folhas no lugar das flechas, e todas caçam sozinhas
+	}
+
+	VenomPool: {
+		DisplayName: Poça de Veneno
+		Description: Quatro poças de veneno espalhadas ao redor do cursor
+	}
+
+	ThornWheel: {
+		DisplayName: Roda de Espinhos
+		Description:
+			'''
+			O chakram fica girando parado no ponto mirado por quatro segundos
+			Doze espinhos saem da borda dele, quicando pelo cenário
+			'''
+	}
+
+	VineLash: {
+		DisplayName: Chicote de Cipó
+		Description: A chicotada entra no chão e uma fileira de espinhos brota à frente
+	}
+
+	HornetNest: {
+		DisplayName: Vespeiro
+		Description: Cinco vespas extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	Droning: {
+		DisplayName: Zumbido
+		Description:
+			'''
+			Uma nuvem de abelhas fica parada onde você mirou, envenenando quem entra
+			Dez abelhas saem junto dela
+			'''
+	}
+
+	HoneyArrow: {
+		DisplayName: Flecha de Mel
+		Description: Quatro flechas, cada uma soltando quatro abelhas na saída
+	}
+
+	RibShot: {
+		DisplayName: Costelas
+		Description: Seis ossos que quicam pelo cenário e atravessam quatro inimigos cada
+	}
+
+	Ossuary: {
+		DisplayName: Ossada
+		Description: Oito ossos saem em círculo e voltam caçando quem estiver por perto
+	}
+
+	MoonPull: {
+		DisplayName: Lua Azul
+		Description:
+			'''
+			O mangual é girado tão largo que puxa tudo por perto para dentro do arco
+			Quem é puxado fica lento
+			'''
+	}
+
+	SkullRing: {
+		DisplayName: Anel de Caveiras
+		Description: Dez caveiras se fecham de todos os lados sobre o ponto mirado
+	}
+
+	FrostWave: {
+		DisplayName: Onda Gélida
+		Description:
+			'''
+			Três ondas de frio saem da lâmina
+			Tudo que estiver perto o bastante congela por um segundo
+			'''
+	}
+
+	FrozenReturn: {
+		DisplayName: Retorno Gelado
+		Description: Três bumerangues que quicam por seis segundos congelando o que tocam
+	}
+
+	IceVolley: {
+		DisplayName: Salva de Gelo
+		Description: Cinco flechas de gelo; cada acerto prende o inimigo por um instante
+	}
+
+	DeepCold: {
+		DisplayName: Frio Profundo
+		Description: Um frio parado no ponto mirado por sete segundos, queimando de gelo quem entra
+	}
+
+	FrostLash: {
+		DisplayName: Chicote Gelado
+		Description: Três nuvens de geada enfileiradas à frente, deixadas pela chicotada
+	}
+
+	Mandible: {
+		DisplayName: Mandíbula
+		Description:
+			'''
+			As presas se fecham e arrastam para perto tudo que estiver no alcance
+			O corte vem junto, com 200% de dano
+			'''
+	}
+
+	LightningThrust: {
+		DisplayName: Trovão
+		Description: Três estocadas de raio em linha, rápidas demais para serem vistas separadas
+	}
+
+	ChainSpark: {
+		DisplayName: Descarga
+		Description: Uma faísca que salta entre até cinco inimigos seguidos
+	}
+
+	Thunderhead: {
+		DisplayName: Nuvem Carregada
+		Description: Uma nuvem parada por oito segundos que eletrifica quem estiver embaixo
+	}
+
+	VileHedge: {
+		DisplayName: Sebe Vil
+		Description: A sebe inteira brota de uma vez, em vez de um espinho por vez
+	}
+
+	LooseBall: {
+		DisplayName: Bola Solta
+		Description: Quatro bolas soltas da corrente, quicando pelo cenário por sete segundos
+	}
+
+	RottedProngs: {
+		DisplayName: Tridente Podre
+		Description: Três dentes cravados de uma vez, todos fazendo sangrar
+	}
+
+	BloodCloud: {
+		DisplayName: Nuvem de Sangue
+		Description:
+			'''
+			Uma nuvem de sangue fica parada sangrando quem estiver embaixo
+			Enquanto ela dura, você se cura mais rápido
+			'''
+	}
+
+	MeteorBeam: {
+		DisplayName: Feixe Meteórico
+		Description: Seis tiros perfurantes em fila, formando uma parede de luz que atravessa tudo
+	}
+
+	Crater: {
+		DisplayName: Cratera
+		Description:
+			'''
+			Uma rocha enorme cai no cursor com 300% de dano
+			O chão onde ela bate fica em brasa por alguns segundos
+			'''
+	}
+
+	ShadowFlight: {
+		DisplayName: Voo Sombrio
+		Description: Sete flechas de sombra que caçam sozinhas e deixam o Inferno Amaldiçoado
+	}
+
+	Bloodletting: {
+		DisplayName: Sangria
+		Description:
+			'''
+			Cinco flechas que abrem feridas e fazem sangrar
+			O sangue que elas tiram volta para você como vida
+			'''
+	}
+
+	LooseMeat: {
+		DisplayName: Bola Solta
+		Description: Três bolas que se soltam da corrente e quicam pelo cenário por sete segundos
+	}
+
+	BurningArrow: {
+		DisplayName: Flecha Incandescente
+		Description:
+			'''
+			Uma flecha que atravessa três inimigos com 180% de dano
+			Poças de fogo ficam no chão ao longo do caminho dela
+			'''
+	}
+
+	Phoenix: {
+		DisplayName: Fênix
+		Description: Dez tiros flamejantes que perseguem o que estiver mais perto
+	}
+
+	FireLoop: {
+		DisplayName: Volta de Fogo
+		Description:
+			'''
+			O bumerangue quica pelo cenário por cinco segundos sem parar
+			E deixa um anel de fogo parado no caminho de ida
+			'''
+	}
+
+	ImpLegion: {
+		DisplayName: Legião Ígnea
+		Description: Cinco diabretes extras por vinte segundos, sem ocupar espaço de lacaio
+	}
+
+	MoltenSun: {
+		DisplayName: Sol Fundido
+		Description:
+			'''
+			Um sol fundido fica parado à frente queimando tudo por cinco segundos
+			Os inimigos soltos por perto são puxados para dentro dele
+			'''
+	}
+
+	BurningLance: {
+		DisplayName: Lança Ígnea
+		Description: Uma investida perfurante com 240% de dano que põe fogo em quem atravessa
+	}
+
+	FireBloom: {
+		DisplayName: Flor de Fogo
+		Description: Uma flor que se abre em oito pétalas de fogo, cada uma quicando pelo cenário
+	}
+}
+
+Projectiles: {
+	ThrownSpear.DisplayName: Lança Arremessada
+	TripleStabProjectile.DisplayName: Estocada Tripla
+	UppercutSlashProjectile.DisplayName: Uppercut Slash
+	DimensionalRift.DisplayName: Fenda Dimensional
+	IaidoDraw.DisplayName: Iaido
+	FrostSpear.DisplayName: Lança Congelante
+	MushroomSpearThrown.DisplayName: Lança de Cogumelo
+	ExcaliburSlash.DisplayName: X-Calibur
+	QuintupleShotProjectile.DisplayName: Tiro Quíntuplo
+	HeroSlash.DisplayName: Corte do Herói
+	HeroComboProjectile.DisplayName: Hero's Combo
+	GungnirCharge.DisplayName: Forceful Throw
+	GungnirSpear.DisplayName: Gungnir
+	LightBurst.DisplayName: Explosão de Luz
+	KatanaIai.DisplayName: Iaijutsu
+	PhantomSlash.DisplayName: Corte Fantasma
+	OrbitingYoyo.DisplayName: Ioiô Orbital
+	FlailSlam.DisplayName: Martelada Sísmica
+	SeismicWave.DisplayName: Onda de Choque
+	RicochetBoomerang.DisplayName: Ricochete
+	SuppressingFireProjectile.DisplayName: Rajada Supressora
+	MagicOvercharge.DisplayName: Sobrecarga
+	SpellPage.DisplayName: Página de Feitiço
+	LassoProjectile.DisplayName: Laço
+	TunnelBore.DisplayName: Túnel
+	FlairSnare.DisplayName: Water Prision
+	WaterPrison.DisplayName: Prisão de Água
+	SwarmKnife.DisplayName: Faca do Enxame
+	HomingKnife.DisplayName: Faca das Chamas das Sombras
+	ShadowflameVolley.DisplayName: Enxame das Sombras
+	FlyingSlash.DisplayName: Corte Voador
+	TerragrimFlurry.DisplayName: Flying Slashes
+	SolarTether.DisplayName: Meteore Hunter
+	PulledMeteor.DisplayName: Meteoro
+	ApocalypseSpear.DisplayName: Apocalipse
+	SpearRain.DisplayName: Chuva de Lanças
+	DaybreakCharge.DisplayName: Apocalipse
+	ZenithCircle.DisplayName: Sword Brothers
+	ZenithBlade.DisplayName: Espada Irmã
+	LightSwordRain.DisplayName: Chuva de Espadas
+	LightSword.DisplayName: Espada de Luz
+	PhantomCharge.DisplayName: Phantom Note
+	QuickSilverShots.DisplayName: Quick Silver
+	VortexBurst.DisplayName: KaBum
+	OnyxBurst.DisplayName: Onix Obsidian
+	ChargedShot.DisplayName: Charged Shot
+	PhantomLaser.DisplayName: Phantom Note
+	EclipseSlash.DisplayName: Eclipse Total
+	EclipseAbsoluteSlash.DisplayName: Eclipse Absoluto
+	DarkTrail.DisplayName: Rastro do Eclipse
+	ThrownSaber.DisplayName: A Força
+	TerraPlant.DisplayName: Terraria
+	TerraGroundBeam.DisplayName: Feixe da Terra
+	ExcaliburExcelsius.DisplayName: X-Calibur Excelsius
+	WindGust.DisplayName: Vendaval
+	GolemPunch.DisplayName: Calidus
+	ChainStrike.DisplayName: Python
+	MedusaChain.DisplayName: Medusa
+	KnifeRain.DisplayName: Chuva Escarlate
+	MadScourge.DisplayName: Mad Attack
+	FireWall.DisplayName: Parede de Fogo
+	SpecialChargedShot.DisplayName: Charged Shot
+	PiercingDart.DisplayName: Dardo Perfurante
+	HeartStake.DisplayName: Estaca no Coração
+	ClusterBombShot.DisplayName: Bomba Cluster
+	ClusterBolt.DisplayName: Virote Cluster
+	BackdraftBurst.DisplayName: Backdraft
+	FlameCarpet.DisplayName: Poça de Chamas
+	MeltdownJet.DisplayName: Meltdown
+	StarfallCall.DisplayName: Constelação
+	SupernovaCall.DisplayName: Supernova
+	SupernovaStar.DisplayName: Estrela Gigante
+	SandstormVortex.DisplayName: Tempestade de Areia
+	AvalancheBall.DisplayName: Avalanche
+	SugarSpray.DisplayName: Açúcar Puro
+	NailPin.DisplayName: Pregar no Lugar
+	FlareMark.DisplayName: Sinalizador de Alvo
+	SteelStorm.DisplayName: Tempestade de Aço
+	FrostSchool.DisplayName: Cardume Congelante
+	FireBottle.DisplayName: Coquetel Incendiário
+	FreeFireBurst.DisplayName: Fogo Livre
+	HarpoonHook.DisplayName: Fisgada
+	ToxicBurst.DisplayName: Bolha Tóxica
+	ToxicCloud.DisplayName: Nuvem Tóxica
+	BlasterBeam.DisplayName: Assédio
+	TotalPrism.DisplayName: Prisma Total
+	OpenBarrel.DisplayName: Cano Aberto
+	FlameBarrage.DisplayName: Barragem
+	BeeHiveTotem.DisplayName: Colmeia
+	GuardBreakerSwing.DisplayName: Quebra-Guarda
+	LavaFissure.DisplayName: Erupção
+	ThornRoots.DisplayName: Raízes
+	RootSpike.DisplayName: Espinho
+	GiantSeed.DisplayName: Semente Gigante
+	ShadowWave.DisplayName: Onda Sombria
+	KawaiBounce.DisplayName: Kawai Jump
+	FallingStarFlight.DisplayName: Falling Star
+	FlowBreaking.DisplayName: Flow Breaking
+	DeathCut.DisplayName: Death Cut
+	ChristmasTreeTotem.DisplayName: Árvore de Natal
+	MasterKeySwing.DisplayName: Chave Mestra
+	LightBladeCombo.DisplayName: Lâmina de Luz
+	BlizzardAura.DisplayName: Nevasca
+	ClubberSwing.DisplayName: Rebatida
+	ArtSlash.DisplayName: Corte
+	ArtBolt.DisplayName: Fagulha
+	ArtZone.DisplayName: Zona
+	// LeafCage.DisplayName: Leaf Cage
+}
+
+Buffs: {
+	DeepFreeze: {
+		DisplayName: Congelamento
+		Description: Congelado por completo
+	}
+
+	Rallied: {
+		DisplayName: Investida
+		Description: Seus lacaios causam 30% mais dano
+	}
+
+	Overdrive: {
+		DisplayName: Sobremarcha
+		Description: Sua picareta minera uma área de 3x3
+	}
+
+	FishersCall: {
+		DisplayName: Chamado do Pescador
+		Description: 30% mais poder de pescaria
+	}
+
+	Trauma: {
+		DisplayName: Trauma
+		Description: Seus golpes deixam os inimigos confusos
+	}
+
+	FinalCut: {
+		DisplayName: Final Cut
+		Description: 6x de velocidade de ataque e o dobro de dano
+	}
+
+	Bubbled: {
+		DisplayName: Prisão de Água
+		Description: Preso dentro de uma bolha
+	}
+
+	Marked: {
+		DisplayName: Marcado
+		Description: Recebe 25% a mais de dano de qualquer fonte
+	}
+
+	Pinned: {
+		DisplayName: Pregado
+		Description: Pregado no lugar, mal consegue se mover
+	}
+
+	FeedingFrenzy: {
+		DisplayName: Frenesi
+		Description: A Piranha Gun solta o cardume inteiro a cada disparo
+	}
+
+	Trance: {
+		DisplayName: Transe
+		Description: Canalizar não gasta mana, e causa 50% a mais de dano
+	}
+
+	Sundered: {
+		DisplayName: Armadura Estilhaçada
+		Description: A defesa não conta para nada
+	}
+
+	StarStep: {
+		DisplayName: Passo Estelar
+		Description: Cada golpe te leva num pulo até o cursor
+	}
+
+	DarkOmen: {
+		DisplayName: Presságio Sombrio
+		Description: Cada golpe solta uma onda de sombra
+	}
+
+	BloodThirst: {
+		DisplayName: Sede de Sangue
+		Description: Cada acerto devolve parte do dano em vida
+	}
+
+	Locked: {
+		DisplayName: Trancado
+		Description: Todo o dano recebido está sendo contado
+	}
+
+	Guarding: {
+		DisplayName: Em Guarda
+		Description: Os golpes são aparados e devolvidos
+	}
+
+	OreSight: {
+		DisplayName: Visão Sagrada
+		Description: O minério, as armadilhas e os inimigos ao redor ficam visíveis
+	}
+
+	GoldenNose: {
+		DisplayName: Faro do Ouro
+		Description: Uma seta aponta para o ouro mais próximo
+	}
+}
+
+Items: {
+	DebugMedallion: {
+		DisplayName: Medalhão de Debug
+		Tooltip: As Artes da Guerra não têm tempo de espera
+	}
+
+	WarEmblem: {
+		DisplayName: Emblema de Guerra
+		Tooltip:
+			'''
+			Libera as Artes da Guerra: segure uma arma e aperte F ou o botão do meio do mouse
+			Com o MultiEquip ligado, o botão do meio é dele e sobra só o F
+			Aperte Q para alternar as artes das armas iguais entre uma após a outra e todas juntas
+			'''
+	}
+}
