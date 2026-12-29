@@ -1,80 +1,74 @@
+**English** | [Português (Brasil)](README.pt-BR.md)
+
 # Dynamics Improvements
 
-Mod para tModLoader (Terraria) que adiciona e melhora mecânicas do jogo. A primeira grande peça são as **Artes da Guerra**: ataques especiais ativados por tecla, específicos para cada arma ou classe de arma.
+A tModLoader (Terraria) mod that adds and improves game mechanics. The first major piece is the **Arts of War** (*Artes da Guerra*): special attacks triggered by a key, specific to each weapon or weapon class.
 
-- Autor: Vini
-- Versão: 0.1
-- Lado: cliente e servidor (`side = Both`)
-- Dependência de mod: AstralFx (biblioteca de efeitos visuais, referenciada em `build.txt`)
-- Integração opcional: MultiEquip (via `Mod.Call`, sem referência de assembly)
+- Author: DiasDoVini
+- Version: 0.1
+- Side: client and server (`side = Both`)
+- Mod dependency: AstralFx (visual effects library, referenced in `build.txt`)
+- Optional integration: MultiEquip (via `Mod.Call`, no assembly reference)
 
-## Funcionalidades
+## Features
 
-- **Artes da Guerra**: cerca de 280 artes. Arte genérica por classe de arma (lanças, espadas curtas e longas, arcos, ioiôs, manguais, bumerangues, armas de fogo, lança-foguetes, cajados e livros mágicos, invocação, chicotes, ferramentas, munição especial, arremessáveis, bombas, sentinelas e outras) e artes exclusivas que sobrepõem a genérica em armas específicas, incluindo as "artes de família" por material de fabricação.
-- Funciona com armas de outros mods quando elas se encaixam nas condições das artes genéricas.
-- **Emblema de Guerra**: acessório necessário para usar as artes. Receita: 10 madeiras + 10 pedras, numa bancada de trabalho.
-- **Medalhão de Debug**: acessório de teste que zera o tempo de espera das artes. Receita: 1 bloco de terra.
-- Algumas artes são carregadas (segure o botão para aumentar a força).
-- Efeitos próprios: congelamento/parada de tempo, rastros e fitas de corte, distorção de fenda dimensional (shader `DimensionalRift`).
-- Localização em português (pt-BR) e inglês (en-US).
-- **Integração com MultiEquip** (opcional): as artes de armas iguais equipadas no MultiEquip podem disparar uma após a outra ou todas juntas, cada uma feita por um clone.
+- **Arts of War**: about 280 arts. A generic art per weapon class (spears, short and long swords, bows, yoyos, flails, boomerangs, firearms, rocket launchers, staves and magic books, summoning, whips, tools, special ammunition, throwables, bombs, sentries and others) and exclusive arts that override the generic one on specific weapons, including the "family arts" by crafting material.
+- Works with weapons from other mods when they fit the conditions of the generic arts.
+- **War Emblem**: accessory required to use the arts. Recipe: 10 wood + 10 stone, at a work bench.
+- **Debug Medallion**: test accessory that zeroes the arts' cooldown. Recipe: 1 dirt block.
+- Some arts are charged (hold the button to increase their strength).
+- Custom effects: time freeze/stop, slash trails and ribbons, dimensional rift distortion (`DimensionalRift` shader).
+- Localization in English (en-US, default) and Portuguese (pt-BR). The mod follows the game language: change it in Settings > Language; any language other than Portuguese falls back to English.
+- **MultiEquip integration** (optional): the arts of identical weapons equipped in MultiEquip can fire one after another or all together, each performed by a clone.
 
-A lista completa de artes, cooldowns e arquivos está em [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md). O plano de temas por família de material está em [PLANO-TEMATICO.md](PLANO-TEMATICO.md).
+## Usage
 
-## Uso
+1. Craft the **War Emblem** and equip it as an accessory.
+2. Hold a weapon that has an art and press the art key: **middle mouse button** (default) or **F** as an alternative. With MultiEquip using the middle button, only F remains.
+3. With MultiEquip active and identical weapons equipped, **Q** toggles between firing the arts in sequence or all at the same time.
+4. The keybinds can be reconfigured in Settings > Controls ("Arte da Guerra" and "Modo das Artes Conjuntas").
 
-1. Fabrique o **Emblema de Guerra** e equipe-o como acessório.
-2. Segure uma arma com arte e pressione a tecla da arte: **botão do meio do mouse** (padrão) ou **F** como alternativa. Com o MultiEquip usando o botão do meio, resta apenas o F.
-3. Com o MultiEquip ativo e armas iguais equipadas, **Q** alterna entre disparar as artes em sequência ou todas ao mesmo tempo.
-4. Os atalhos podem ser reconfigurados em Configurações > Controles ("Arte da Guerra" e "Modo das Artes Conjuntas").
+Each weapon's tooltip shows the art's name, description and cooldown.
 
-O tooltip de cada arma mostra o nome da arte, a descrição e o tempo de espera.
+## Prerequisites
 
-## Pré-requisitos
-
-- Terraria com [tModLoader](https://github.com/tModLoader/tModLoader) (Steam)
+- Terraria with [tModLoader](https://github.com/tModLoader/tModLoader) (Steam)
 - .NET SDK 8.0 (`net8.0`)
-- O mod **AstralFx** compilado, em uma pasta irmã deste projeto (`..\AstralFx`), pois o `.csproj` referencia `..\AstralFx\bin\Debug\net8.0\AstralFx.dll`
+- The **AstralFx** mod built, in a folder next to this project (`..\AstralFx`), since the `.csproj` references `..\AstralFx\bin\Debug\net8.0\AstralFx.dll`
 
-## Build e instalação
+## Build and installation
 
-1. Clone este repositório dentro de `Documents\My Games\Terraria\tModLoader\ModSources\` (ou aponte o tModLoader para ele), com o AstralFx ao lado.
-2. O `.csproj` importa `tMLMod.targets` de `C:\Program Files (x86)\Steam\steamapps\common\tModLoader\`. Se o tModLoader estiver em outro caminho, ajuste essa linha em `DynamicsImprovments.csproj`.
-3. No tModLoader, abra **Workshop > Develop Mods** e use **Build + Reload** (ou compile com `dotnet build`).
+1. Clone this repository inside `Documents\My Games\Terraria\tModLoader\ModSources\` (or point tModLoader to it), with AstralFx next to it.
+2. The `.csproj` imports `tMLMod.targets` from `C:\Program Files (x86)\Steam\steamapps\common\tModLoader\`. If tModLoader is in another path, adjust that line in `DynamicsImprovments.csproj`.
+3. In tModLoader, open **Workshop > Develop Mods** and use **Build + Reload** (or build with `dotnet build`).
 
 ### Shaders
 
-O shader fonte fica em `Shaders/DimensionalRift.fx`, e o binário compilado em `Assets/Effects/DimensionalRift.fxc` já está versionado. Para recompilar, use `compile-shaders.ps1`, que depende do projeto `ShaderCompiler` da pasta irmã `..\LunaticMovset-tools`.
+The shader source is in `Shaders/DimensionalRift.fx`, and the compiled binary in `Assets/Effects/DimensionalRift.fxc` is already versioned. To recompile, use `compile-shaders.ps1`, which depends on the `ShaderCompiler` project in the sibling folder `..\LunaticMovset-tools`.
 
-## Estrutura do projeto
+## Project structure
 
 ```
-DynamicsImprovments.cs   Classe principal do mod
-build.txt                Metadados e dependências do mod
-description.txt          Descrição exibida no tModLoader
-Assets/Effects/          Shaders compilados (.fxc)
-Shaders/                 Shaders fonte (.fx), ignorados no build do mod
+DynamicsImprovments.cs   Main mod class
+build.txt                Mod metadata and dependencies
+description.txt          Description shown in tModLoader
+Assets/Effects/          Compiled shaders (.fxc)
+Shaders/                 Source shaders (.fx), ignored in the mod build
 Common/
-  Effects/               Câmera, paleta, texturas, fantasmas, distorção e fitas de corte
-  Freeze/                Congelamento e parada de tempo
-  Integration/           API do MultiEquip (Mod.Call)
-  Tools/                 Auxiliares de mineração
-  WeaponArts/            Núcleo do sistema de artes: jogador, tecla, tooltip, alvos, projéteis base
+  Effects/               Camera, palette, textures, ghosts, distortion and slash ribbons
+  Freeze/                Time freeze and stop
+  Integration/           MultiEquip API (Mod.Call)
+  Tools/                 Mining helpers
+  WeaponArts/            Core of the arts system: player, key, tooltip, targets, base projectiles
 Content/
-  Buffs/                 Buffs das artes e Congelamento Profundo
-  Items/                 Emblema de Guerra e Medalhão de Debug
-  Projectiles/           Projéteis de cada arte
-  WeaponArts/            Definição das artes (genéricas, exclusivas, de família)
-Localization/            Textos pt-BR e en-US (.hjson)
+  Buffs/                 Arts' buffs and Deep Freeze
+  Items/                 War Emblem and Debug Medallion
+  Projectiles/           Projectiles for each art
+  WeaponArts/            Art definitions (generic, exclusive, family)
+Localization/            pt-BR and en-US texts (.hjson)
 Properties/              launchSettings.json
 ```
 
-## Documentação adicional
+## License
 
-- [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md): cobertura de todas as artes
-- [PLANO-TEMATICO.md](PLANO-TEMATICO.md): plano temático por família de armas
-- [MULTIEQUIP-API-PROMPT.md](MULTIEQUIP-API-PROMPT.md): contrato da integração que o MultiEquip deve implementar
-
-## Licença
-
-Nenhum arquivo de licença foi definido neste repositório.
+No license file has been defined in this repository.
