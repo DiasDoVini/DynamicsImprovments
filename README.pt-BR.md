@@ -4,7 +4,7 @@
 
 Mod para tModLoader (Terraria) que adiciona e melhora mecânicas do jogo. A primeira grande peça são as **Artes da Guerra**: ataques especiais ativados por tecla, específicos para cada arma ou classe de arma.
 
-- Autor: Vini
+- Autor: DiasDoVini
 - Versão: 0.1
 - Lado: cliente e servidor (`side = Both`)
 - Dependência de mod: AstralFx (biblioteca de efeitos visuais, referenciada em `build.txt`)
@@ -18,10 +18,8 @@ Mod para tModLoader (Terraria) que adiciona e melhora mecânicas do jogo. A prim
 - **Medalhão de Debug**: acessório de teste que zera o tempo de espera das artes. Receita: 1 bloco de terra.
 - Algumas artes são carregadas (segure o botão para aumentar a força).
 - Efeitos próprios: congelamento/parada de tempo, rastros e fitas de corte, distorção de fenda dimensional (shader `DimensionalRift`).
-- Localização em português (pt-BR) e inglês (en-US).
+- Localização em inglês (en-US, padrão) e português (pt-BR). O mod segue o idioma do jogo: troque em Configurações > Idioma; qualquer idioma que não seja português usa inglês.
 - **Integração com MultiEquip** (opcional): as artes de armas iguais equipadas no MultiEquip podem disparar uma após a outra ou todas juntas, cada uma feita por um clone.
-
-A lista completa de artes, cooldowns e arquivos está em [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md). O plano de temas por família de material está em [PLANO-TEMATICO.md](PLANO-TEMATICO.md).
 
 ## Uso
 
@@ -70,12 +68,6 @@ Content/
 Localization/            Textos pt-BR e en-US (.hjson)
 Properties/              launchSettings.json
 ```
-
-## Documentação adicional
-
-- [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md): cobertura de todas as artes
-- [PLANO-TEMATICO.md](PLANO-TEMATICO.md): plano temático por família de armas
-- [MULTIEQUIP-API-PROMPT.md](MULTIEQUIP-API-PROMPT.md): contrato da integração que o MultiEquip deve implementar
 
 ## Licença
 

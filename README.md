@@ -4,7 +4,7 @@
 
 A tModLoader (Terraria) mod that adds and improves game mechanics. The first major piece is the **Arts of War** (*Artes da Guerra*): special attacks triggered by a key, specific to each weapon or weapon class.
 
-- Author: Vini
+- Author: DiasDoVini
 - Version: 0.1
 - Side: client and server (`side = Both`)
 - Mod dependency: AstralFx (visual effects library, referenced in `build.txt`)
@@ -18,10 +18,8 @@ A tModLoader (Terraria) mod that adds and improves game mechanics. The first maj
 - **Debug Medallion**: test accessory that zeroes the arts' cooldown. Recipe: 1 dirt block.
 - Some arts are charged (hold the button to increase their strength).
 - Custom effects: time freeze/stop, slash trails and ribbons, dimensional rift distortion (`DimensionalRift` shader).
-- Localization in Portuguese (pt-BR) and English (en-US).
+- Localization in English (en-US, default) and Portuguese (pt-BR). The mod follows the game language: change it in Settings > Language; any language other than Portuguese falls back to English.
 - **MultiEquip integration** (optional): the arts of identical weapons equipped in MultiEquip can fire one after another or all together, each performed by a clone.
-
-The full list of arts, cooldowns and files is in [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md) (Portuguese). The theme plan by material family is in [PLANO-TEMATICO.md](PLANO-TEMATICO.md) (Portuguese).
 
 ## Usage
 
@@ -70,12 +68,6 @@ Content/
 Localization/            pt-BR and en-US texts (.hjson)
 Properties/              launchSettings.json
 ```
-
-## Additional documentation
-
-- [ARTES-DA-GUERRA.md](ARTES-DA-GUERRA.md) (Portuguese): coverage of all arts
-- [PLANO-TEMATICO.md](PLANO-TEMATICO.md) (Portuguese): theme plan by weapon family
-- [MULTIEQUIP-API-PROMPT.md](MULTIEQUIP-API-PROMPT.md) (Portuguese): contract of the integration that MultiEquip must implement
 
 ## License
 
